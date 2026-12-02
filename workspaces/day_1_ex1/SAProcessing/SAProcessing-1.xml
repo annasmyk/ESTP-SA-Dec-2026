@@ -1,0 +1,2938 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<informationSet xmlns="ec/tss.core">
+    <item name="metadata">
+        <subset>
+            <item name="@timestamp">
+                <string>2026-12-02T12:21:35.1727788</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa1">
+        <subset>
+            <item name="name">
+                <string>IPI_nace4
+RF0893 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="IPI_nace4&#10;RF0893 (frozen)" source="" identifier="499c3086-2086-43f5-a5ff-d57babe791e0">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>108.6354704628 82.8162036985 92.1748561598 85.5083015228 70.698257005 85.3682171357 86.1269267873 50.9055391091 100.2096781898 99.1927546666 98.7797012385 97.2562480642 96.9916433917 83.312527443 103.0605523986 80.9638935455 93.8658421734 88.2879697927 89.5430972889 53.0831048938 107.4553011203 99.8416384482 101.8483354927 108.8493338476 108.0012684188 103.8817200245 89.1216165698 107.3117105846 75.6358202195 107.5201721195 99.4754909214 68.5663536541 120.0937957691 99.953484629 117.3354510062 100.4607492776 103.9227356754 96.1951672788 87.5506204714 97.5162158379 79.5949010994 104.8855721328 95.0730970302 54.5999439587 116.82997938 102.8603709918 113.9791428145 116.0604939358 138.2014098923 91.7584572919 89.5363627209 106.0809440582 92.0492466617 111.2985152294 99.8321933654 60.5364715488 110.425586159 126.7601064316 106.6559501403 135.5908263561 125.6048639269 92.9144438358 119.438341333 109.7660159971 97.4865819651 116.7330366751 100.6665058694 80.3354355758 121.6597159021 111.4640836726 104.9634839948 129.5507394003 125.6592776626 106.6872080522 119.6919966434 106.7523756613 93.8902240265 103.6530871135 92.5068041995 64.2370711168 119.5315562233 125.6712193215 120.0609651589 104.6023879139 136.1864186395 126.9010799338 95.9486025937 125.6832957113 101.1605982612 130.9743712066 121.3022855026 79.5098162902 137.1353651831 130.4828054477 111.976996125 133.8144929578 139.7081476326 108.9916226479 127.3213876515 96.8646860002 107.3951354428 113.1235183895 102.0794161482 83.5231342182 137.603673719 124.8701738127 132.2351550053 118.8651195814 133.3576188506 123.234231678 126.7256526229 110.3673027037 118.3677845639 129.8472789904 120.3450093956 85.1403443652 140.6700795528 126.1265401062 126.9226714189 144.6537280994 129.7883602857 131.9210039975 123.1708848181 121.0376357049 135.2038876903 123.833803752 122.9779336765 79.7923497023 133.3879980344 130.6758653879 136.460486257 159.080530078 151.8332850877 138.089564102 148.6640234957 120.8341039993 125.0427257549 131.3698300138 132.701991932 93.9524713879 148.7207581473 144.8079540744 145.5285966545 138.4363728369 129.3749790931 140.4765066898 140.2577690161 136.6355430574 110.4626875422 141.3861514247 128.7177607905 76.7193053026 141.3485396498 133.9336716322 132.6603689936 145.9949903588 131.305008657 117.5088846828 126.4446210829 114.2144349527 118.4379689016 124.0963521659 118.5492680014 83.9378397695 141.2519752595 123.7469018393 133.1317156795 139.2004161227 116.9536358041 143.4257271377 137.5115373514 118.9638633493 138.9072082044 139.7752278107 123.7476439697 93.9069295824 139.6761157039 128.7801961231 135.1612440623 144.3163617012 138.8234102471 136.2758523306 145.5168024661 131.6861357601 139.9439735786 140.7064117229 134.9009676305 81.9094770694 152.1873560447 127.078030965 143.942411729 160.8558197809 150.026632773 141.8698631381 150.5107346302 138.3628992693 142.7333265118 142.5796823231 122.549463453 109.3011727804 146.7275951026 144.1471417138 140.5832789296 133.2491613887 163.4741643505 146.0069697908 147.3090932975 111.3931153978 137.1340936114 127.8657225527 134.3448485827 83.3700362667 138.0030886881 118.5635345943 135.1560598682 144.4597886518 135.3405219398 134.2161747257 136.5317414748 96.4407872289 133.972971085 134.8726345408 127.2649661525 87.7148633577 134.3470563976 112.0421475472 127.3751187697 105.5960945968 118.443555559 123.8095021248 96.0239733561 88.2766812286 102.4457899483 102.4129581718 84.1397434994 62.7812550253 78.9018800578 79.8221667073 112.8269604223 127.4211388337 115.2312281781 125.5782667895 129.5541690174 102.4102026576 116.3638341943 119.3724336636 82.2179064128 48.5361924408 120.4193551943 113.106880318 116.4251996302 135.6421004135 109.9915304882 118.5613857036 137.2182519324 86.9551401038 115.5845980903 123.8364457032 72.5666970728 72.1800511562 104.2805687442 115.2253097956 119.8405832691 110.8302446907 129.0483940362 114.5647934711 108.6209081823 91.0551716606 108.4398137226 115.7910787662 97.5837727292 48.1727136276 108.8381923031 110.7425409496 106.8981807564 42.3821845551 117.1582769558 110.0660289811 112.328966384 109.6427451592 76.4147343931 111.4318021964 123.9721188196 47.9093374835 119.8192952078 122.7070972817 92.1600534349 95.8127720153 117.4080454862 107.4803859661 101.8293881989 90.8336669626 89.674312793 91.1995863989 105.0630185686 61.7925018151 114.8300360136 101.2088966997 109.9008498579 85.7516692462 125.9457578207 109.2522208121 102.414697833 80.1927259291 106.7630122558 109.0690725252 103.1186653254 67.5407360317 104.3697174769 106.8803868005 106.6701544176 77.7828527721 115.6654918556 112.0023721257 113.8625072802 66.5316743669 84.337355614 105.2437643871 107.6656543783 58.735965343 102.7964802349 94.0655362576 116.9209653894 83.5696859619 116.3169872669 96.2108003917 104.5686908825 79.3155820111 104.363223269 112.2076003789 116.3914273762 63.6810826718 108.4651298625 117.0037016524 96.6333158972 92.7269149512 107.2128985075 101.6997479646 108.4430157191 107.4336182556 87.4171889343 103.5240045567 102.5588158248 58.3402963176 98.1326151292 105.9489860355 101.5919569567 98.4879928998 110.4194319667 106.9173788209 96.1428819311 105.7604121292 92.5292487514 110.2045218658 112.3318102471 67.233834182 112.3437221566 110.2541437074 114.8979806699 97.0102370252 114.0695926817 100.306270676 102.1364731376 106.2416018376 91.4995825427 94.5618952572 100.9105594303 59.248970302 104.7427317344 86.7280930717 89.3185144014 88.8407079252 95.0113914558 98.6119459897 111.239478149 91.636451458 102.4749914087 95.0142887265 90.5337454505 46.3996978604 103.1598461651 106.7718441189 102.5210310455 103.5281250492 116.8249877948 102.78205644 108.983908008 85.0178050384 100.5221164622 92.9739667199 99.2633322427 48.692582055 87.0128005036 93.2781836356 96.4150803368 92.3438593401 114.3366898263 77.4953810528 94.0730991604 71.0829394317 106.0672266121 69.3958033198 93.0332135237 37.054749175 91.6668329756 93.0666545316 80.8256507591 66.4641787474 103.5281250492 116.8249877948 102.78205644 108.983908008 100.5221164622 92.9739667199 99.2633322427</data>
+                    <metaData>
+                        <property name="series.name" value="RF0893"/>
+                        <property name="sheet.gridLayout" value="VERTICAL"/>
+                        <property name="sheet.name" value="IPI_nace4"/>
+                        <property name="@source" value="XCLPRVDR"/>
+                        <property name="@id" value="demetra://tsprovider/XCLPRVDR/20111201/SERIES?file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4_ind.xlsx#seriesName=RF0893&amp;sheetName=IPI_nace4"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec1</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="ao">
+        <double>0.0</double>
+    </item>
+    <item name="ls">
+        <double>0.0</double>
+    </item>
+    <item name="tc">
+        <double>0.0</double>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="leapyear">
+                <string>LeapYear</string>
+            </item>
+            <item name="test">
+                <string>Remove</string>
+            </item>
+        </subset>
+    </item>
+    <item name="easter">
+        <subset>
+            <item name="type">
+                <string>Easter</string>
+            </item>
+            <item name="param">
+                <integer>8</integer>
+            </item>
+            <item name="test">
+                <string>Add</string>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="d">
+        <integer>1</integer>
+    </item>
+    <item name="theta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.8800162491884762</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.8013140446298146</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="outlier1">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2008-12-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2008-12-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-25.36224419961409</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier2">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2012-12-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2012-12-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-63.588058991601535</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Good</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa2">
+        <subset>
+            <item name="name">
+                <string>IPI_nace4
+RF1031 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="IPI_nace4&#10;RF1031 (frozen)" source="" identifier="3caf2662-a956-47c7-b325-6fcfd0310495">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>87.6248925527 91.8550444347 102.9507686496 101.4428343197 100.0543259797 101.9081405297 57.5691899408 92.7946628217 96.3551069087 92.3622208797 86.0161436077 69.0122745438 93.8618053347 96.2968268307 104.1038895096 108.0459693596 99.3837745977 104.5739472996 61.8557636258 94.2630088217 101.0933213297 93.9783773497 88.0710215177 70.1642790788 93.5073542447 96.6724465377 106.1051357196 108.6112727696 97.1380819987 110.8696203496 61.6666816968 95.2728460127 106.6344023596 92.2527795187 86.9289294287 75.3014351767 86.6063508747 93.7044512747 105.6878704496 103.2232720696 93.5854008937 107.7451671196 58.4352921838 94.3191550297 104.8814228496 90.0822871357 87.9159287757 75.9983324997 89.2359205347 94.9448820617 106.8759600596 100.7500688997 99.3122037527 108.0942140296 58.7020531198 98.6044849867 104.3191109296 91.5925321917 90.0862921917 72.7964366748 93.4280997747 96.9304677527 109.9293954496 103.4493787096 104.4692136796 110.4595538996 59.2090610008 99.8264838407 106.4414665596 96.1755485477 92.4503384057 74.4716034377 97.6212047627 102.9100680796 107.3636791896 109.6809060596 105.7504552896 108.2680872796 64.5984388738 101.4786653697 109.0349502596 100.8970345597 92.3274749617 78.0633120927 99.7409007127 101.8031467897 107.7962618896 116.5057462196 105.3476404096 110.8984109996 64.3641515138 99.6661782317 110.4436657696 103.6041073496 93.3210505787 83.5794960587 101.1046720697 102.0041037897 115.0912956696 115.6698757296 103.0595902896 115.6787143396 66.4352623848 103.7071353596 113.9766495096 101.0068686797 94.2212792297 82.5210263457 96.6221875677 102.3270089196 117.5199134996 111.4763442196 104.4345939896 115.9838805996 64.3723333288 104.3031867496 113.3591807396 102.5583285396 97.6465239957 82.2887741227 96.9671755697 105.0651601896 117.1630809796 108.0594292096 111.6933441496 112.3703950496 62.8932611558 105.0132365096 108.9116175396 99.3627192557 94.7587264827 80.0480597737 100.2852093297 102.1797053896 114.1136081196 112.9971071996 111.3363104896 113.5848134996 64.8496310858 105.2177776796 107.6629215596 100.5395882497 96.1793394747 80.1832904447 104.7150078896 105.2010941296 116.1961047796 116.0573039696 109.9324745796 111.6351268596 66.2440971988 104.4042907496 109.3862710196 105.1188183596 96.0189573007 83.4324251107 101.2641904897 102.7705817696 112.3493344696 116.3585513196 106.4907789196 111.0594139596 64.7536609368 98.6380118227 109.6251652396 100.4847721797 92.0841386207 83.2916707177 100.1449578897 102.7705476596 118.3439517096 113.5236932696 104.1748938896 116.1601690096 63.5454126678 102.6415634396 110.0124368196 98.1307089107 95.9758409667 84.1645852907 98.3598885377 102.1299752296 117.1999654096 112.1777576896 109.5572294096 114.0234051796 61.1187543838 103.1710230996 108.1437398996 97.7817827327 96.1654935167 83.3168403737 99.2377569377 101.3678520697 119.3184883696 110.3986029596 113.9742234296 108.3277533296 66.1944665768 102.9401096596 103.3674974396 102.7778160896 98.7706533707 81.1210777617 106.9002446896 108.4528265896 121.3879265596 118.6669748396 115.4046668296 110.0273506496 61.0530172758 102.2814408797 99.7931715617 115.3627546096 101.4245980797 85.3173191617 108.5645319696 112.0247965696 115.6223531796 122.8944185696 111.4407147996 104.8349647896 66.5572167098 98.4289710967 109.1559289996 111.8212765096 93.0740892467 86.5876129947 88.4284660517 96.9513224927 103.3039317396 100.7421283997 108.1084670296 112.9877428496 64.8227659968 80.5505870587 88.6485783937 97.7792792827 93.9542843857 74.8810143737 85.5815164097 86.2525315497 106.9375773296 102.4952590396 108.6223913396 110.9109710896 61.7142273618 88.6231731457 102.2884440397 97.5785818117 106.5512166796 91.7839119187 99.6097050647 96.3009900067 111.5574418496 93.9263170507 108.3202051996 107.7307282396 54.8642806428 102.9227472796 102.2202706997 102.8917394396 105.3275481596 89.2107156687 95.7812950197 98.1059948547 112.0454361396 107.0885394896 110.3114700196 107.4150197696 82.2579634667 100.5432691797 90.0211179877 111.1899390896 103.3201668696 87.3199650497 107.5077080396 94.5474381057 106.4499296796 111.1675711896 95.1755579337 103.4238142696 50.4939493798 101.2724680097 96.6693700177 105.2100437996 88.4030005017 79.2880711417 93.5908116527 94.2063860807 102.6040189896 114.3423279896 100.0431703397 106.2341637896 72.9846415468 85.9015646197 95.9881906077 106.4273211096 104.2723252996 89.5522324907 96.2351898126 96.4075556332 106.8427430135 115.7728343378 109.7711972879 115.8000583963 87.5881000286 95.2386100552 93.3239349472 96.9604671703 97.2512735812 88.8080357352 96.9491864908 96.0510484469 105.2139873521 106.8736254295 109.3370438592 116.732375506 73.2363922515 103.9423720031 99.7593633826 103.2338819927 96.6086326698 87.6888961357 98.7571249501 95.5182608887 110.7292350283 111.42616695 113.7185894013 115.8974207935 82.1165052618 108.2552348905 97.5220425597 102.7932523194 97.6311824616 87.3325892327 100.054298251 92.5394315022 116.8522543598 115.3880743854 122.0173447024 120.3492241426 98.5701154289 117.2525619158 106.5500424801 109.6526403546 107.6117348944 83.3864970734 104.8424125481 98.0145799149 112.6308108028 106.5381147408 117.9086854354 120.6940416811 98.9242426787 115.8435188597 108.2200063191 110.3858655701 105.6975639309 88.1764005402 110.979983046 108.0521908233 102.0778166941 84.5554505603 79.1928495052 115.8057200434 114.8917040604 86.0737040808 102.2091132422 97.5929138054 102.855119942 75.4233809893 104.9649118102 88.4516340892 114.1417152191 124.5939161651 110.6555631562 123.2186898383 90.2454917709 116.5173289718 118.2832692235 117.7568350319 114.2690539751 94.4578202819 121.1619591888 109.7746632724 135.8611777804 127.6563000375 134.6978276942 140.1530966721 114.6274073251 125.2730017843 116.9151595374 121.6383756032 124.8467594259 88.4325543365 118.9300824792 114.8158545917 141.12381027 135.8970159851 142.5754260225 145.1830829238 96.7881350562 129.9954885958 124.6094184666 119.0128043721 128.877111826 101.2489830221 94.4578202819 121.1619591888 109.7746632724 135.8611777804 134.6978276942 140.1530966721 114.6274073251</data>
+                    <metaData>
+                        <property name="series.name" value="RF1031"/>
+                        <property name="sheet.gridLayout" value="VERTICAL"/>
+                        <property name="sheet.name" value="IPI_nace4"/>
+                        <property name="@source" value="XCLPRVDR"/>
+                        <property name="@id" value="demetra://tsprovider/XCLPRVDR/20111201/SERIES?file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4_ind.xlsx#seriesName=RF1031&amp;sheetName=IPI_nace4"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec1</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="ao">
+        <double>0.0</double>
+    </item>
+    <item name="ls">
+        <double>0.0</double>
+    </item>
+    <item name="tc">
+        <double>0.0</double>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="leapyear">
+                <string>LeapYear</string>
+            </item>
+            <item name="test">
+                <string>Remove</string>
+            </item>
+        </subset>
+    </item>
+    <item name="easter">
+        <subset>
+            <item name="type">
+                <string>Easter</string>
+            </item>
+            <item name="param">
+                <integer>8</integer>
+            </item>
+            <item name="test">
+                <string>Add</string>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="d">
+        <integer>1</integer>
+    </item>
+    <item name="theta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.9158698431540191</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.44017704671307906</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="leapyear">
+                <string>LeapYear</string>
+            </item>
+            <item name="autoadjust">
+                <boolean>false</boolean>
+            </item>
+            <item name="lpcoef">
+                <param type="Estimated">
+                    <value>3.7600631378356537</value>
+                </param>
+            </item>
+            <item name="tdcoef">
+                <params>
+                    <coef type="Estimated">
+                        <value>0.5189711446415142</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.5203274608161146</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>1.6056123743130124</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.11616394864092135</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.2989760599613991</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>-1.21282078633995</value>
+                    </coef>
+                </params>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier1">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2008-11-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2008-11-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-8.954313236003006</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier2">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2009-08-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2009-08-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-11.891795629145864</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier3">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2009-12-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2009-12-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-10.533925260779148</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier4">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2011-04-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2011-04-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-12.791355015047174</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier5">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2012-07-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2012-07-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>16.846466525919684</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier6">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2013-05-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2013-05-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-14.546876339467074</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier7">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2013-07-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2013-07-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-22.089600090022</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier8">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2013-11-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2013-11-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-13.80970333071976</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier9">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2014-08-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2014-08-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-13.045079387124833</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier10">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2015-08-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2015-08-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-6.573084560196218</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier11">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2019-04-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2019-04-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-17.594888042883298</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier12">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2020-03-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2020-03-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-12.591698268349687</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier13">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2020-04-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2020-04-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-34.82080180707188</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier14">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2020-06-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2020-06-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>15.426114591986604</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier15">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2020-07-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2020-07-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>35.95224660488839</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier16">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2021-08-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2021-08-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>12.65701548128407</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier17">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2023-07-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2023-07-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-16.118004225974527</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier18">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2024-01-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2024-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-38.3347912268814</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier19">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2024-02-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2024-02-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>25.87712282883518</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Good</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa3">
+        <subset>
+            <item name="name">
+                <string>IPI_nace4
+RF1020 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="IPI_nace4&#10;RF1020 (frozen)" source="" identifier="d07ac08d-5e7e-4d1a-95af-96a8d9954f06">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>71.152733155 73.406339102 90.5343751237 80.5607340288 80.1867186009 94.8252901736 85.6410981228 70.401433968 89.0787863577 83.8913229148 85.6918090008 84.6313620228 76.2172032389 76.9560077309 91.5484214677 85.8046037498 79.6493086689 97.3058143116 92.0178905477 71.515435069 93.4591891357 85.3592549268 87.7389371997 86.0440922158 75.9293824689 77.2561771359 93.3083017237 86.2535404348 77.8495388129 103.1639296785 91.7366115487 72.281575541 98.5818345796 83.7919123888 86.6011474068 92.3439122597 70.32566482 74.8842961479 92.9413641287 81.9746624858 75.0023061749 100.2566342986 86.9295328888 71.558035752 96.9612325546 81.8204890138 87.5844238877 93.1985305797 72.460911628 75.8755944229 93.9861632467 80.0105804839 79.5919526549 100.5814281786 87.3263658848 74.8092289219 96.4413822866 83.1922238308 89.7466108817 89.2719631467 75.8650203889 77.4623824249 96.6713379746 82.1542296328 83.7249393128 102.7823669885 88.0806108327 75.7363300799 98.4034694676 87.3549121738 92.1017363777 91.3262645307 79.2698987829 82.2410069678 94.4150640547 87.1029868448 84.7517702628 100.7432093886 96.0979460316 76.9898080199 100.8011008086 91.6433757007 91.9793324837 95.7308626956 80.9911178858 81.3564016308 94.7954757886 92.5229303507 84.4289422198 103.1907197385 95.7494148406 75.6147070799 102.1034362385 94.1021687457 92.9691683757 102.4954841485 82.0985176898 81.5169990038 101.2106877586 91.8591218837 82.5952353178 107.6387861885 98.8304490726 78.6805081439 105.3696215685 91.7431372557 93.8659965647 101.1974602886 78.4586711379 81.7750460908 103.3463987585 88.5288336907 83.6972035478 107.9227472785 95.7615883086 79.1327134349 104.7987867685 93.1523023297 97.2783260856 100.9126455986 78.7388109399 83.9632553868 103.0325989385 85.8152887638 89.5145871947 104.5603978285 93.5612951967 79.6714165669 100.6870814986 90.2497724587 94.4014206307 98.1648091986 81.4331070638 81.6573375178 100.3509159486 89.7365437947 89.2284523527 105.6904166285 96.4716304326 79.8265985269 99.5326815896 91.3187055147 95.8166753026 98.3306470116 85.0301700418 84.0718808918 102.1822508385 92.1668007217 88.1033741507 103.8762277085 98.5460686756 79.2094270939 101.1258953686 95.4779606146 95.6568985776 102.3151395385 82.2280553638 82.1295317598 98.7994190426 92.4060314377 85.3450837848 103.3405354785 96.3288646856 74.8346585809 101.3467463986 91.2689186787 91.7369121137 102.1425210185 81.3192164738 82.1295007698 104.0710565985 90.1547370817 83.4890694338 108.0867721485 94.5314533446 77.8720700389 101.7047719085 89.1307564807 95.6139351156 103.2129943485 79.8697161259 81.6175896848 103.0650401685 89.0858609137 87.8026380527 106.0985180785 90.9215079887 78.2737662109 99.9771927076 88.8138345257 95.8028823796 102.1733895685 80.5825519628 81.0085344648 104.9280607185 87.6729465577 91.3425539137 100.7987261686 98.4722312216 78.0985777729 95.5616298676 93.3516613797 98.3982134806 99.4806698566 86.8046127068 86.6705201468 106.7479149685 94.2392659767 92.4889605897 102.3802017785 90.8237122897 77.5988601749 92.2572189197 104.7823849785 101.0421577986 104.6266197785 105.4291459285 101.5821192685 112.9306465184 110.2178183584 104.2744945385 114.0320178784 111.7779066884 86.2445635328 110.8983995684 116.5015105583 100.6525009186 116.3839026783 95.0995884506 97.9907784536 111.2738564484 114.0162861384 97.6778611866 117.7226687983 108.7213878684 84.7647771388 118.7879141283 114.4305630084 114.1624468884 119.0678423883 97.1164361346 101.9793718185 124.6803724182 109.2543950184 104.9054764885 122.6823200882 109.2035183584 94.0569396277 118.5091279783 115.2736255984 117.1999366383 128.3560104582 104.6155945885 106.6088877085 123.4491424582 108.5653026384 126.0877181782 127.6253036382 110.0982883784 98.2009140846 127.1835447782 120.5261457683 119.3026012583 120.1000593883 108.3817317585 113.0937456384 120.7063840683 108.3821352685 103.1495937185 118.4798878883 114.9262723984 91.3820825697 111.6163408584 124.0302154582 111.3097401184 115.0674710184 99.4325463666 98.6488944716 110.6966608584 105.9946335285 99.0886795676 108.0887634885 114.5865287984 81.6268020678 106.7564016285 116.6702495983 102.9181154985 117.3151707383 90.7405828227 90.1675330387 100.8754085386 104.3670725085 90.3978320277 107.6723436285 104.0573201185 76.2374685189 106.7777182385 111.6429525284 97.0407409786 113.4630930384 89.2073828924 88.5423724665 103.3999997858 104.5884912345 90.0178568246 107.9497320574 109.0971012772 85.5261226654 106.8547450457 101.3247443855 96.6565088989 116.8349424661 89.9898903706 95.3192456284 108.9051215447 98.7244656486 97.2696993068 111.6194309922 97.8170711408 88.9176507438 105.5594073693 97.7786834941 98.1933925629 114.5119268606 91.4941656549 85.6260411453 103.7810459481 94.9835576017 97.5419391728 111.6137683061 95.2335692475 85.3491126647 104.6537110756 99.7590141767 97.0547773968 101.4816186215 95.7248628523 94.0306058651 110.0867602214 100.6351494271 102.9621397026 108.0795669804 100.8880945029 87.6011385607 97.867463063 108.2014569481 92.0331222516 100.3038872889 98.858277243 89.1979652002 98.5956203234 102.5570834168 93.417391558 95.2984623798 113.7238600691 84.5698377369 100.4150800399 102.6872589636 92.7954427873 100.7767879088 101.0343712914 100.7489766842 108.5230704614 103.081336493 100.5295970928 125.6226346953 125.3308354215 105.3787269209 129.1129030052 120.2549256392 118.8274420473 132.7592429475 118.7231465161 122.7145222511 132.9191003877 123.7219543609 108.4744534687 135.1661433832 117.8805494996 108.069722627 122.7546044955 119.0107450775 113.9449373122 129.8958463749 109.4717867511 105.1039356166 122.0879206629 106.7140717712 115.8699224999 129.4162118643 108.5396306966 108.8743651369 123.8406893512 118.3756399363 120.2245219521 129.1782372618 108.8269848065 107.5757657339 123.0739139683 102.072940976 111.721622809 129.3148328543 106.2414262965 100.0508382362 116.5836728791 120.3283171073 112.1718038436 114.9513128806 129.8958463749 109.4717867511 105.1039356166 122.0879206629 115.8699224999 129.4162118643 108.5396306966</data>
+                    <metaData>
+                        <property name="series.name" value="RF1020"/>
+                        <property name="sheet.gridLayout" value="VERTICAL"/>
+                        <property name="sheet.name" value="IPI_nace4"/>
+                        <property name="@source" value="XCLPRVDR"/>
+                        <property name="@id" value="demetra://tsprovider/XCLPRVDR/20111201/SERIES?file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4_ind.xlsx#seriesName=RF1020&amp;sheetName=IPI_nace4"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec1</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="ao">
+        <double>0.0</double>
+    </item>
+    <item name="ls">
+        <double>0.0</double>
+    </item>
+    <item name="tc">
+        <double>0.0</double>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="leapyear">
+                <string>LeapYear</string>
+            </item>
+            <item name="test">
+                <string>Remove</string>
+            </item>
+        </subset>
+    </item>
+    <item name="easter">
+        <subset>
+            <item name="type">
+                <string>Easter</string>
+            </item>
+            <item name="param">
+                <integer>8</integer>
+            </item>
+            <item name="test">
+                <string>Add</string>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Log</string>
+    </item>
+    <item name="adjust">
+        <string>LeapYear</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="d">
+        <integer>1</integer>
+    </item>
+    <item name="theta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.7510523040988993</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.539653709182109</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="autoadjust">
+                <boolean>false</boolean>
+            </item>
+            <item name="tdcoef">
+                <params>
+                    <coef type="Estimated">
+                        <value>0.008518838684142754</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.007277487759484196</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.013262973374255459</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.005661837281809868</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.002015536373841981</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>-0.01670297971310908</value>
+                    </coef>
+                </params>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier1">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2008-01-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2008-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.12018009082127187</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier2">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2011-05-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2011-05-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.16956504923408053</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier3">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2019-07-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2019-07-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.13199036178893783</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier4">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2020-01-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2020-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.1018519202273648</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier5">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2020-06-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2020-06-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.1324016601851417</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier6">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2021-01-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2021-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.10415560259776248</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier7">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2024-01-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2024-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.18864900369768683</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier8">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2024-04-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2024-04-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.14818098532605595</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Good</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa4">
+        <subset>
+            <item name="name">
+                <string>IPI_nace4
+RF1012 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="IPI_nace4&#10;RF1012 (frozen)" source="" identifier="ee953eca-feeb-47ab-bba5-a15ad575ff1a">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>82.786438993 72.501634213 83.717280522 78.595726684 85.942817354 81.978387079 76.505250911 78.999544443 77.725097723 86.14565111 81.768216112 83.68591467 91.84344055 77.036864615 88.866201798 90.109888758 88.129517574 84.615895013 84.387889695 77.225563256 86.08829485 97.452618997 91.438134244 96.769875884 90.895944103 78.870219858 92.076431222 94.859560953 86.455344663 96.605290411 91.737453307 83.839133912 98.410957592 95.669567971 90.469022956 96.111873717 85.876071579 88.786600044 95.461282261 95.006078861 87.065683394 103.36413727 88.909055175 86.804713281 106.32424403 99.040097695 95.348181216 102.94274355 92.767126778 87.463336467 101.9444427 95.979936355 100.55082386 107.66087592 91.540032962 94.832377547 103.4648821 97.830821935 102.06225173 106.02822383 105.74227471 97.861025365 118.7484788 102.37273929 114.65744331 116.07111136 95.853592715 102.12374847 105.9586947 111.36680564 110.68778044 107.99970008 111.65965481 100.89582046 109.21460059 117.16672689 115.37713091 104.98201709 116.38572174 107.39911582 112.82090556 126.00812817 113.53812194 123.86387794 119.69753004 105.69190692 113.13477165 125.77389447 115.27646894 114.16962418 116.84899951 100.71868154 119.38089812 123.89922382 107.45287974 133.51726827 114.5651403 107.84083889 124.32790958 125.99371671 114.75420036 123.6448467 119.43253548 109.0241257 123.88091637 124.66618401 117.14556499 126.46902807 110.28054236 106.07999583 130.04816184 116.86137718 113.3750303 123.32045587 106.59903158 104.26586094 113.99531109 115.23078074 110.91900727 118.39441304 108.31694879 106.9800713 122.27084904 107.62906712 125.45704784 115.42811989 110.26845602 113.9690922 117.12262347 125.92916925 124.24827867 114.47234994 121.48486187 108.30735141 122.34776406 119.439888 126.70043781 120.31805764 119.54853903 116.85422293 113.11398776 133.14557684 122.85500662 116.09534183 121.61860938 106.44996054 118.78665737 119.50337969 117.80736836 107.34954272 117.56849037 104.91492305 110.16354289 121.02694438 106.5978649 114.62055137 112.33137933 102.55348628 109.17640442 115.24406513 108.5566355 107.00523924 109.42177112 95.203454474 111.05776585 116.79875673 103.48255995 117.9152679 107.72079272 99.261559239 119.70834066 108.85096272 100.70535741 115.5275332 101.27251464 102.09285224 106.76256501 103.97481082 104.89477689 111.68604959 102.12253544 95.805621693 113.13412099 106.6799085 110.87266735 109.53088474 95.618907004 105.95504833 104.99048827 102.27383489 107.4507628 109.18342504 100.89475687 92.354856399 104.09274356 84.143330992 93.019070449 92.91711437 87.560759973 98.836457576 99.406843628 104.56479386 101.83383339 98.809526744 102.90941909 91.670290755 100.2178562 98.392320027 101.18149362 100.87895719 101.43672584 100.1159186 93.50946877 109.97337037 102.74339565 100.11166392 103.8855443 95.449014133 96.157818552 104.73310991 98.273285623 98.758365427 102.27334202 89.143186709 98.927169187 103.42131943 89.460487355 106.54527527 93.740918267 85.904406364 96.350919412 99.384398676 93.476065905 99.013400408 97.484015562 90.404030153 98.212051763 100.11258628 96.980064149 108.29629275 90.272552554 88.894260871 104.50650827 97.93142764 96.255670956 104.17406965 94.669878956 97.702275438 100.28808466 99.397351551 100.80243581 112.44901487 97.185078685 92.1824677 106.62511852 97.064226524 104.67118615 99.081312164 93.138933345 100.80852486 101.81502523 100.10648554 100.92627773 110.29836687 100.53609996 93.96540847 101.39964966 96.319033157 100.19226505 97.67856962 98.611822102 97.264355875 91.843510453 109.18677445 101.24778366 101.92017793 103.83317252 91.712951701 98.290323164 100.27146119 99.062030021 92.793096499 101.40956049 95.920982374 94.997510007 106.33990903 93.387782347 99.722193708 97.230220207 86.830560436 89.87643124 102.08405513 96.825517292 97.742747039 100.67293541 90.98449369 101.02692303 105.23851531 91.704371992 109.58815191 96.847884918 87.855487081 101.90094556 101.7175105 91.952947566 104.47833747 100.69027071 96.788274476 102.58212057 104.29986005 98.645408719 112.24095238 94.433187591 90.30175951 102.35830843 94.504524576 94.696193296 93.482378911 86.297375506 99.447963172 101.18303281 97.786472681 98.676331021 105.53290125 97.311413691 87.6551144354 100.7323310914 85.951585017 95.6216925396 92.1099723795 88.9162822576 98.2972520834 96.7581574884 100.9601085478 99.1794129092 101.620900697 102.3252566665 91.2431705628 105.7990609009 99.5240185492 103.5150903093 97.7463413235 98.8256151538 97.0818648293 91.8469105733 107.1989398883 99.4867941874 101.5199666955 100.8667066548 89.6636068994 95.0027926597 100.3005070816 100.6313477633 92.5462936014 99.6371781889 94.7575986897 96.5735134019 107.5121631093 94.1232736632 104.6545087289 96.9687107775 87.2725050054 99.052703242 96.3376169419 91.0324009151 97.4782393073 97.5577226694 90.5636363984 97.6866446327 98.9148453549 94.6286338151 108.7101743371 86.7228188222 82.3807847133 95.3624067381 87.1053110626 85.6826622927 95.2574053148 93.8166065565 97.7777886221 101.269693594 97.6886494627 97.8736760063 107.9799020102 93.088547069 85.9182247697 96.6183376367 78.2898674886 79.4791581188 76.5694480414 75.6827215731 87.6699980818 89.7223619849 90.0877078659 91.0292301163 97.5806610042 86.3677399527 73.7922799298 85.1693573285 77.2766437821 89.0387188361 93.3230418481 85.3395680498 94.189529474 90.6871196996 97.199050882 93.9545023701 95.4113923367 107.9799020102 93.088547069 85.9182247697 96.6183376367 79.4791581188 76.5694480414 75.6827215731</data>
+                    <metaData>
+                        <property name="series.name" value="RF1012"/>
+                        <property name="sheet.gridLayout" value="VERTICAL"/>
+                        <property name="sheet.name" value="IPI_nace4"/>
+                        <property name="@source" value="XCLPRVDR"/>
+                        <property name="@id" value="demetra://tsprovider/XCLPRVDR/20111201/SERIES?file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4_ind.xlsx#seriesName=RF1012&amp;sheetName=IPI_nace4"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec1</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="ao">
+        <double>0.0</double>
+    </item>
+    <item name="ls">
+        <double>0.0</double>
+    </item>
+    <item name="tc">
+        <double>0.0</double>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="leapyear">
+                <string>LeapYear</string>
+            </item>
+            <item name="test">
+                <string>Remove</string>
+            </item>
+        </subset>
+    </item>
+    <item name="easter">
+        <subset>
+            <item name="type">
+                <string>Easter</string>
+            </item>
+            <item name="param">
+                <integer>8</integer>
+            </item>
+            <item name="test">
+                <string>Add</string>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="d">
+        <integer>1</integer>
+    </item>
+    <item name="theta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.532276408533837</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.7478541610524767</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="leapyear">
+                <string>LeapYear</string>
+            </item>
+            <item name="autoadjust">
+                <boolean>false</boolean>
+            </item>
+            <item name="lpcoef">
+                <param type="Estimated">
+                    <value>1.686897266010825</value>
+                </param>
+            </item>
+            <item name="tdcoef">
+                <params>
+                    <coef type="Estimated">
+                        <value>1.0002318567279502</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>1.9637334943176572</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>1.353703771442643</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.7718117963229696</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>0.6631966374772679</value>
+                    </coef>
+                    <coef type="Estimated">
+                        <value>-2.7824804691117295</value>
+                    </coef>
+                </params>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier1">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>1997-12-01</string>
+            </item>
+            <item name="name">
+                <string>AO (1997-12-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>8.83733668340388</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier2">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2006-04-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2006-04-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-13.28609517613681</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier3">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2022-04-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2022-04-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-12.369849984346786</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier4">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2022-06-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2022-06-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-9.291934513454503</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier5">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2024-01-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2024-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>13.368963810908264</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier6">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2024-05-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2024-05-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-14.56924563853902</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Good</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa5">
+        <subset>
+            <item name="name">
+                <string>RF1082 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="RF1082 (frozen)" source="" identifier="f7e7c1df-66d9-42b5-8af5-a2065c809f51">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>74.7400328490766 98.1763023195437 96.5734089980469 84.5032732728851 76.0545491587417 79.4235077744838 70.479994740485 80.0522013627256 106.544519771298 111.181140863797 91.3670767429719 93.7674747459511 71.5465936088061 91.5152792414121 91.9038941993555 84.864471994719 73.6852145587517 76.6379608576964 68.5213920012073 76.2567857520852 98.1392766798712 119.894686062489 94.3098581079472 96.7449296325013 71.4031895092478 94.1453557055741 94.0709843367208 86.1504949855926 75.2971033707504 79.8325135558973 69.8085253458935 77.538938173539 98.966286952744 120.959207334661 93.1535045486361 95.3490037702953 59.4373730362993 83.9007016844129 84.7345367350047 76.6290645831636 68.6586915273183 70.9011399015347 68.5697188637744 80.4880066723543 107.150164999684 125.166066313718 92.5424499102643 102.762545048552 74.3336620460072 94.748450835458 91.6503713886828 80.2882025767861 73.2799434388912 76.008647431573 66.5918515928017 81.9108100474209 107.008385760873 111.152341852495 94.8782944124431 111.697638234345 70.1736330270616 85.1233534311517 93.3574031166086 85.1487993530149 74.4968274836167 80.3572319328197 71.4341843923165 85.0254558643441 109.241013948682 127.269408320646 105.333858986604 96.6315353605022 71.2222103854789 96.2634707759828 95.6352097084358 84.6789080857802 83.0485743783328 72.3062529755836 80.4475133183389 77.3556414400113 110.23064661025 129.887470096792 92.2372503218742 103.576604509972 77.2533636746237 93.9763295499711 91.7766448435005 88.0334949594813 78.1636660223162 78.9522438809391 87.2844626978402 94.2345091586107 108.410264616582 125.440629673008 100.683867747634 107.667430647952 74.0654428666613 86.0859013027467 95.7721388537474 87.5953139027234 68.5229909292317 74.5568081384607 80.6107865945598 92.4785912875983 105.198486109136 116.633855668613 99.5479024837925 107.832977745543 69.1134988033994 91.4566915393301 92.4007390971967 79.4808263872673 72.2855685852645 79.9908120987224 78.1570113339151 88.6855336672092 103.432254019886 123.133942145484 102.42548508145 103.125164334416 71.1911917052482 83.2175518372363 95.4595174579951 81.5701062428245 76.942487238724 74.4164077065197 78.4456402985611 95.9960867184524 94.5057353525131 121.081359612514 105.209725963074 102.230793464549 77.2218232460242 90.2324383208969 95.075697474434 86.4753476560811 80.6687743604913 81.1287518223969 81.4670580290208 92.9600884057074 92.4771296856352 123.282908718766 98.8858695679499 94.8430252674168 78.5695615457583 93.4463846234882 96.2502043899137 85.0680510529445 82.865011079831 82.3108959824323 82.689450270351 99.3102898845913 98.985472391833 121.682881005699 98.9958277984956 94.9971000703403 75.3828192874363 85.2848834454636 89.0234888463516 85.3983777357952 76.8438187692404 76.759731147028 76.8083430894564 77.4046778270098 99.9312232299677 118.567860995745 89.5958635024652 106.159538821469 81.4091911876774 91.3305060426708 95.5028596588991 85.3707381331895 78.5778547873947 85.5191762170803 85.5059609190328 96.2475475856841 108.447475857959 119.945132676307 101.156758862794 112.128659479326 79.6949855482206 89.4081314087273 89.3832874395383 81.5374652501943 81.0118668929296 82.2949656153489 78.9637820188578 98.4270197089226 101.752223668243 115.684213343684 98.8843768046475 110.192082559319 82.7072562183838 90.3510318100828 96.5067571628534 84.0334869700714 84.1487846512824 83.8763105808139 81.3635524790362 99.8858759821423 102.392175593958 117.816715058168 101.842822980935 108.032086529906 85.3772975721122 93.0867566348753 98.3689846238948 91.3003277221871 80.51711729365 85.1954080858656 86.233982363255 105.294549851267 96.3145486774789 115.520219864105 98.7084412093477 109.798097895111 85.8236637936579 89.623834808803 85.3277196642688 91.8176506916629 82.0574043553182 86.5624636072508 81.7887545018653 77.4513746122219 97.6859163363794 119.690936579778 90.1225412202065 125.950349820383 73.9354595695249 90.6388403906149 92.7685434681954 81.5706073767029 76.865548116082 77.2917852843909 80.153789731627 77.9601233088599 97.6866443305347 113.651100062909 90.8652604051533 96.3034943698988 76.569069617163 92.1580698355593 92.6023403846321 76.2826428664214 75.5107827104078 75.2583073214307 79.0213816526674 78.1195037752145 98.8688345216597 112.77978375654 91.065742552619 88.7029044400518 77.2236919732976 84.0358558044831 98.66901503656 79.1183707341286 78.3656485171098 75.541698262646 83.5383500788398 83.0658936596622 101.921085827346 114.435776082694 85.9295107274474 94.1376188969966 76.4581674465151 90.5783829216034 88.8788216090681 76.7134707317782 74.1822237799571 79.217026415891 89.1874648857249 81.4849756215377 94.4189865505749 121.409133270975 95.2061794947113 87.0024910686673 78.4136190312043 99.3800415694178 82.7944253747028 78.3363586907185 76.8541490686246 76.8759912611324 76.3483382609607 75.6931211889903 94.7955721760355 114.372294757226 98.492185502451 96.6449250532604 85.648783327782 107.497469660625 99.2125489130762 85.0644733098712 72.7819062804131 80.1747040051157 81.3347317415282 77.9823619459636 114.599624650393 136.855020532984 95.1442750635884 99.6560290631216 76.7545819589262 99.916687556067 89.3585717720686 81.0136166225813 72.8015726127581 85.0154318013342 75.1557606024467 82.511765905653 116.710962709952 133.157795234286 94.2414458079109 101.321488304616 85.0330580087497 98.2034315341059 93.8652207679832 80.7101047217616 80.6798980892065 89.8175650638935 80.3760818068919 87.8911303384213 117.177027196136 132.435613283164 96.1049744291186 106.28179676175 78.0062285580434 98.6047269110084 99.0288081669671 76.1413298842139 81.2064142656266 80.7976638277899 78.3121239467004 85.4854146016636 117.554008750181 126.035722211208 97.6564585600286 91.5147030118513 73.7410850562403 89.6758014682849 76.4145112763311 70.5927694858133 66.2281515757955 78.2402041124649 72.0797853717762 65.9796338458457 104.455317794131 125.405549810179 86.9659836893658 81.8083454844256 77.5154184740463 93.9013166555695 86.0841144682247 83.2855543963138 67.1398206434326 83.4365190167229 69.7092242005015 68.7963269559791 107.107187282564 122.57805683075 90.0206492586083 89.8733300989572 75.2103031694794 105.236936615276 89.3189127789226 76.5873216732386 79.8537344574204 92.9271035460557 74.2117254329658 74.9401321889507 122.168790132499 122.743375652593 91.928593177379 90.5330040571669 89.2639602597534 96.5512236046942 108.753630644918 93.2298499168708 82.3198424838542 105.057212359534 90.8822432034736 90.821468557041 125.370399268299 117.100881387124 107.925241873358 92.724046441081 99.1404942428287 99.9842489250162 91.7773131227079 88.7353635529361 93.6557962136472 107.48506088005 85.4772480214796 94.2242240876302 123.78610518716 120.195848981781 113.112353886432 88.8165446547411 94.8647964725074 102.636988054701 109.070478082283 87.7189171491185 91.6102287989177 122.110686860663 89.7363674051741 88.5924108591547 118.79387111453 137.619757698446 121.235262329182 87.614574725132 92.8226725006104 101.530388756161 95.8568706476185 90.6623910243166 83.6357659365866 95.6596694622668 103.453102891893 84.7882471768401 121.954655105248 131.615414730906 94.2154476679618 73.7985057398832 83.9558821462097 85.181201855993 85.416149129604 81.2381796598107 72.9282102918831 84.998153428507 84.6215625851216 71.3976395051048 107.954743322337 122.793589366637 94.2154476679618 73.7985057398832</data>
+                    <metaData>
+                        <property name="@source" value="Txt"/>
+                        <property name="@id" value="demetra://tsprovider/Txt/20111201/SERIES?datePattern=dd%2FMM%2Fyyyy&amp;delimiter=SEMICOLON&amp;file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4.csv#seriesIndex=23"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec2</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="types">
+        <strings>
+            <items>AO LS TC</items>
+        </strings>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="mauto">
+                        <string>FTEST</string>
+                    </item>
+                    <item name="option">
+                        <string>TD7</string>
+                    </item>
+                    <item name="leapyear">
+                        <string>LeapYear</string>
+                    </item>
+                </subset>
+            </item>
+            <item name="easter">
+                <subset>
+                    <item name="type">
+                        <string>IncludeEaster</string>
+                    </item>
+                    <item name="test">
+                        <boolean>true</boolean>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Log</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="d">
+        <integer>1</integer>
+    </item>
+    <item name="theta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.7356066118043934</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.5752357641794729</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="pftd">
+                        <double>0.0</double>
+                    </item>
+                    <item name="option">
+                        <string>TD2</string>
+                    </item>
+                    <item name="tdcoef">
+                        <params>
+                            <coef type="Estimated">
+<value>0.005830338411154511</value>
+                            </coef>
+                        </params>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier1">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2008-12-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2008-12-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.22588862319045516</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Good</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa6">
+        <subset>
+            <item name="name">
+                <string>RF1083 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="RF1083 (frozen)" source="" identifier="b60d642c-d7ba-4c5e-b2e0-6ae3bee6342d">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>89.0794603975743 82.2346189588757 85.8857679811017 98.5293364463157 107.756888546548 80.3549408145706 86.7279519571613 84.0065472552166 92.2718914802382 107.093101698839 91.171927486903 89.4008735980942 95.68706026819 86.1495870067181 86.4930914103622 105.08247942388 106.318391604717 80.859585127124 93.5799860471219 82.773665157397 95.8326155448302 108.005651147763 93.0163736193176 90.5658049215251 95.0539830808669 86.3064145354942 88.188029851943 105.582218937599 103.469719854281 87.0476605546749 91.5029441313082 82.2360149245696 102.563080843824 104.419854452163 91.0851339419616 97.822567691251 87.5352105251517 83.8810325762731 88.2809447212002 100.283801938078 99.7518594135568 85.9228873741362 87.4248823579502 85.0366965091067 104.688419800107 103.018628649977 93.1560351451431 99.3604938431464 90.2546266843191 84.9186353238597 89.2921617831457 97.5773469035237 106.492138316983 85.5538684499364 87.1852090056734 90.7000877429232 102.380158753384 104.787320986468 95.5972968127564 94.4532042248193 94.7949628036995 86.6299414518395 91.8447505059901 100.162771897223 112.27924154086 86.6258634114288 86.1613977789557 90.3328870412917 103.070921481065 110.589686335015 98.1156613088447 96.6374589491426 99.3967492887767 90.7483268066838 96.411026594546 105.102110960666 118.343342123142 90.9490867557595 90.3351405743037 94.5982507606734 108.564665796512 116.153662156749 103.036821218281 101.604308303097 103.444185920453 94.4584224443486 100.318549937022 109.368775571937 123.057859507967 94.6324555938964 94.0151026541429 98.4706872714088 112.901974225084 120.850168982935 107.205557415121 105.694718126412 105.427408328219 96.5622238712088 101.879498697302 111.20659594911 123.352599028748 96.0496941142194 95.847603514902 100.761688945544 113.41711724599 122.509488946105 108.72870562744 106.793732445782 107.136666991707 98.1913310601844 103.452558724232 112.953302857759 124.904210411534 97.5207019105742 97.4080781231061 102.482841532727 114.897770276899 124.352904677596 110.37593226243 108.323791865044 105.599810323615 96.6328829586897 102.154056047705 111.465606155587 124.169370481923 96.3250695487117 95.995409931163 100.806379067299 114.093990764864 122.905740174288 109.065055677866 107.244657625227 105.741757605818 96.7655048731273 102.287997615449 111.613013453224 124.317059444725 96.4508388404944 96.1247019136195 100.945608333312 114.231992689148 123.064827175625 109.206702435195 107.380181762229 116.541451180188 106.288563782142 113.180204881843 123.330626881788 139.550776050691 106.789512829386 105.905290349735 110.760127708476 127.925587608006 136.441852589324 121.014245841962 119.486730875703 107.645958733082 97.7812053122433 105.029290933572 114.265739229699 131.679742449453 99.1731506844583 97.7811663870276 101.762926487003 120.38278012637 126.913126224374 112.494165078926 111.615493703297 100.450143827674 91.4773453859109 97.7207293028617 106.4218112657 121.238216361811 92.2285069819932 91.2686300302822 95.2804394118461 111.026016582725 117.907258274389 104.551746574709 103.418080470189 87.2248406986029 80.8337765948696 85.0051826646904 95.1209296833184 102.539508513847 80.8824171211402 79.9310285835599 85.2086729959073 96.0463691045794 100.969966998629 90.3955749334905 91.4717619602672 81.8781126634665 75.3543591616932 78.6757780286343 86.0469571473192 93.252860846429 74.1053609254686 74.4752096822353 78.7518242429407 86.0486984272128 94.3334310923224 83.7855642789281 81.7953901998494 91.7594017408144 82.1264069546047 88.1765819852323 92.3558606716376 83.0178195019544 83.2715890974548 83.472301989277 77.0250719829091 83.7772794128573 99.42440127735 100.900094604233 84.566627715284 94.4547153980169 85.7697349434651 93.2293943222329 102.28361947653 83.3489716139562 86.7398004431953 89.3240532713352 76.9139424455895 91.152246441713 91.7208846300435 78.0156528882033 84.5711175890009 88.9884691139179 86.2174961969011 86.246418304625 93.1989653189102 83.5062028193778 88.3399391263967 97.89414067931 80.4124434022626 104.691440617207 107.381323124799 100.966960451668 106.247145587257 101.50540600303 94.1771391899131 99.0080284133988 100.471265963257 89.2179710362697 107.534896256476 101.72313938647 84.7157650079274 92.1115181552341 104.126454018894 101.383197835596 96.1465667806371 102.290236070624 88.0263852421713 97.7749264071708 96.7157412934256 96.5197447963572 96.5744223279721 103.728743543587 89.4298215556637 97.3841590813582 111.34165935867 100.287111062885 106.182531068347 94.3364316788459 93.7886029045181 97.459195230864 92.3668319610559 97.1994416769939 89.4099430394254 91.3166295045651 85.7542169019353 83.8056669205025 98.0077803116953 91.5770192277133 99.0904886043326 89.5677840902578 83.7952294664797 95.0854853037099 114.284590634273 99.5628802928025 87.9706892761508 92.8867234670238 86.4803841848171 100.90613095642 108.337828151831 90.7559985848661 95.9654305450142 84.2653902540557 84.6397941075117 81.385922611721 96.0686809156985 88.5362727576332 87.9584319290822 95.7837355431386 88.1197841575971 102.376709327787 112.633152217039 89.3479379428156 115.692193122238 94.6911360563183 93.7870149818225 94.0270108464187 103.456916887296 88.7526928525818 95.0976856483824 82.600901436271 79.2735546515346 102.199798907136 103.898822782041 94.6189182297045 105.38637439431 85.7941703304293 91.4158213660873 103.470051811335 93.1439193627363 98.4338183984189 96.0953885675888 85.4733519674044 93.8972404990467 94.2683966960317 96.388501846752 95.4563863012324 103.455565769938 82.3133698100903 86.7636684204491 89.8226274982216 80.8001094896753 95.7651206043821 82.1605884473723 84.4214608940907 91.6641604649562 93.9659697931216 96.9057087166424 94.7492746896246 87.5646962337809 83.7462420771679 87.8593966097871 93.1922073350005 94.4276147573969 89.1780014090864 88.5474670981687 94.3332602150638 83.6076261125168 93.1499159943164 104.395369610308 94.6341534533801 89.114078795471 100.682962660411 83.0717604761393 93.9105447485485 93.1508422493646 92.7225918051698 94.636882810527 111.381097247534 83.7065881114256 109.192271600878 109.67403573805 97.8217132742231 85.9297308293497 102.173634140513 90.4497747940703 111.1424623048 102.927075465478 79.3852080735184 97.707628189018 85.0804900734837 73.3882249987773 101.717665731071 101.692496368794 100.315851780658 90.1022336786348 99.9535148061237 95.05038719639 106.817655066082 100.027692973285 92.2272646334462 107.896777996989 100.864833389704 88.1368496622406 107.38909185639 101.297364375747 104.10637364921 96.2321943943922 93.7913824952188 94.6193678707824 106.365543968839 92.3175960367682 101.197306834147 98.563506098082 89.4702994211602 84.399477902624 94.2001885060225 91.5787194025811 92.6918620234331 89.9877235471806 88.8397504168422 92.6342572523557 99.7767400777449 86.8691564071958 88.5397932901129 88.4562779303892 92.9294894086151 88.1878760315419 86.8867860359916 90.2113649547225 84.5245937120214 75.7934635740155 87.514641730504 91.2774759121285 89.0493529889145 87.3751657936319 84.6319834043863 95.8513102923639 100.619416395318 76.3003265277926 86.0598809800234 95.4064884920411 79.3008496500816 78.5862168733269 92.719910779928 87.1176671560291 89.5552244033868 96.8813006966571 90.8602086952021 92.6393332952087 95.4934890745784 72.0019597361799 98.6156296633565 105.557398279586 79.3008496500816 78.5862168733269</data>
+                    <metaData>
+                        <property name="@source" value="Txt"/>
+                        <property name="@id" value="demetra://tsprovider/Txt/20111201/SERIES?datePattern=dd%2FMM%2Fyyyy&amp;delimiter=SEMICOLON&amp;file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4.csv#seriesIndex=24"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec2</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="types">
+        <strings>
+            <items>AO LS TC</items>
+        </strings>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="mauto">
+                        <string>FTEST</string>
+                    </item>
+                    <item name="option">
+                        <string>TD7</string>
+                    </item>
+                    <item name="leapyear">
+                        <string>LeapYear</string>
+                    </item>
+                </subset>
+            </item>
+            <item name="easter">
+                <subset>
+                    <item name="type">
+                        <string>IncludeEaster</string>
+                    </item>
+                    <item name="test">
+                        <boolean>true</boolean>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Log</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="phi">
+        <params>
+            <coef type="Estimated">
+                <value>0.02695144904218618</value>
+            </coef>
+            <coef type="Estimated">
+                <value>0.00737122343181393</value>
+            </coef>
+            <coef type="Estimated">
+                <value>-0.1273422539217174</value>
+            </coef>
+        </params>
+    </item>
+    <item name="d">
+        <integer>1</integer>
+    </item>
+    <item name="theta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.7342523756642738</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.38402970529987884</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="pftd">
+                        <double>0.0</double>
+                    </item>
+                    <item name="option">
+                        <string>TD2</string>
+                    </item>
+                    <item name="tdcoef">
+                        <params>
+                            <coef type="Estimated">
+<value>0.00609817166573336</value>
+                            </coef>
+                        </params>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier1">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2002-01-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2002-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.13825669654397124</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier2">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2008-10-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2008-10-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-0.17231707443717997</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier3">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2010-06-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2010-06-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.14720140115827515</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier4">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2013-04-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2013-04-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.18616701211495776</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier5">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2015-07-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2015-07-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-0.14478427528825483</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier6">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2020-05-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2020-05-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-0.16417358375395405</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier7">
+        <subset>
+            <item name="type">
+                <string>TC</string>
+            </item>
+            <item name="pos">
+                <string>2020-07-01</string>
+            </item>
+            <item name="rate">
+                <double>0.7</double>
+            </item>
+            <item name="name">
+                <string>TC (2020-07-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-0.15911226547671942</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Severe</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa7">
+        <subset>
+            <item name="name">
+                <string>RF1084 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="RF1084 (frozen)" source="" identifier="7262a7df-e616-467f-827d-6ebee28686cb">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 99.998521139709 82.7007354954893 87.2559075529452 107.137551944797 104.921849094054 96.2142336184619 117.378403391101 103.952269177885 107.265071545325 118.84691864077 102.786285303052 93.2676605862327 78.2731136498878 87.0344491427847 88.855342060055 111.113989482011 91.7158954757633 110.070259445715 108.914202997711 104.69434865935 108.532362316644 106.158620333388 104.584324576753 114.416254378775 83.1082209076697 105.311949418485 98.4714125359165 110.958308559005 111.299728403131 119.774646877341 128.417040031217 128.627502976424 123.913251280927 120.942941798499 116.807573202393 105.05783488406 78.1910830495832 110.574768654686 117.439954139972 124.094693893587 124.401812791633 130.784969521012 148.321690900435 164.483488698679 133.717035100706 187.704082945658 162.844549912832 104.7723802655 82.9549917660204 109.229357907783 117.068523220736 119.459488487019 129.212065282066 116.758009544798 124.910968006712 140.055923913325 125.914916069874 116.312334806551 122.391677746585 104.7723802655 82.9549917660204</data>
+                    <metaData>
+                        <property name="@source" value="Txt"/>
+                        <property name="@id" value="demetra://tsprovider/Txt/20111201/SERIES?datePattern=dd%2FMM%2Fyyyy&amp;delimiter=SEMICOLON&amp;file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4.csv#seriesIndex=25"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec2</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="types">
+        <strings>
+            <items>AO LS TC</items>
+        </strings>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="mauto">
+                        <string>FTEST</string>
+                    </item>
+                    <item name="option">
+                        <string>TD7</string>
+                    </item>
+                    <item name="leapyear">
+                        <string>LeapYear</string>
+                    </item>
+                </subset>
+            </item>
+            <item name="easter">
+                <subset>
+                    <item name="type">
+                        <string>IncludeEaster</string>
+                    </item>
+                    <item name="test">
+                        <boolean>true</boolean>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Undefined</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa8">
+        <subset>
+            <item name="name">
+                <string>RF1085 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="RF1085 (frozen)" source="" identifier="15a663a7-792a-43d2-8e29-c299253ce23c">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>80.8520678201067 77.3235348031543 86.3164933496904 96.3631522511307 82.7791632494256 90.2176101147445 71.6809930354646 61.4387955536444 74.8061249033425 95.5393931926347 84.1407866401759 79.8377229797402 86.8493730665051 81.0047014508944 86.9268532872033 102.772232614308 81.6740976458068 90.7841985639462 77.344221062674 60.5371028895769 77.6928448466016 96.3534808928094 85.8429999225376 80.8780482798052 86.2747719650055 81.1521828626608 88.6302835225648 103.260962969527 79.4857492782332 97.731783367202 75.6275458749309 60.143917493301 83.149331196093 93.1545517230827 84.0607083597936 87.3585520161471 79.4504410854071 78.8716429035964 88.7236816272782 98.0790284962127 76.62968121875 96.4689571825998 72.2569973985265 62.1922003541949 84.872381125422 91.9044896087438 85.9719122464931 88.7319681390815 81.9186797872041 79.847276721592 89.7399597756498 95.4320953907153 81.8075787993765 96.0546461403313 72.0589141151549 66.334151105466 83.0010371988214 93.4823591763803 88.2248914478692 84.3496203794637 86.0396650682911 81.4563772084139 92.3053582832153 97.9606779902853 86.2532383262823 97.2582192036832 71.2127238507765 66.0656017347164 83.5610519796028 98.6587302045946 90.549045955757 86.3002259672595 90.018997318795 86.8506404444719 89.4166039469263 104.397770890609 87.1305745526854 93.0402465259534 80.8739827144217 66.3756150699773 85.0261380244963 103.955099875679 89.6545510840154 90.7200403891538 92.0382680657815 85.6000141247121 89.6105588284082 111.528291756096 86.3799027374129 96.9853982470649 81.0707682192855 65.0371101883098 88.1895897110956 107.719740973605 90.6025966245717 97.9843237130662 92.3100755500581 84.7303232600612 95.7320621910312 109.635290986201 83.2779366348217 99.7260767390702 81.7687065412497 66.4491938857006 88.3822916439899 102.003337638429 90.4154588714529 95.4691361614549 87.1127868289639 84.8754531419266 97.8391290434943 104.685703839914 84.3206119749355 100.75070437782 78.2802430468633 67.9046741475494 88.6365438419196 104.126032212183 94.261889437745 94.8515775647207 87.7750925365387 87.9433816023155 97.7191613918194 101.207917263636 91.5347963888598 97.8553831269392 77.474890470101 71.1400204626164 85.4703502082778 100.855763787953 91.1968031131067 91.981140112067 91.1399345023284 84.9521384604616 94.4965852611605 106.28992748657 90.7577576981507 98.7350598146366 80.9447805530297 70.8606986906762 83.1007650094061 101.920801533097 92.4694877766724 91.810098037515 95.9575467654644 87.8408437813524 96.3951077093637 109.434409801549 89.2286726140118 95.6993439327655 83.3856912381762 69.3902947822073 84.8995910181672 107.868181791078 92.0185458557249 96.1913224485806 92.8364007540674 86.0962426729144 93.2293686507267 110.485986973454 86.4791885236895 96.9744505256805 82.6942836177084 65.0149165336008 88.4226181469124 102.810965343181 87.8806741059186 96.4750995613692 91.7979910110474 86.1205810362291 98.9308527103041 107.283539917628 84.2399553435656 103.320915138192 79.7911530664489 69.3285209526328 88.626029651245 99.5598397950498 92.5899087025985 97.7316363192685 90.133794724243 85.550548969043 97.6918453010749 105.337779219863 89.4100872368189 101.627178376785 76.6562043875046 71.8343445258839 88.6502324817768 100.286173089162 93.1269712731279 96.2910452834253 92.5899348098774 86.3531698622606 98.9275594004552 102.566362895578 90.7719981730635 101.364370135072 77.7725805267268 71.4268284776495 87.0996794467884 103.589969399179 94.825507514859 93.1399983370335 97.005515379312 88.7999334001434 98.8975151757552 109.256929439286 91.5556862054191 102.684363123398 84.5206546606092 73.3685874574391 86.1980756823948 107.905142030651 96.0061408480907 97.2312779654338 98.1067905554016 92.3301576817132 94.5960675745778 114.715905759122 89.6541363334812 100.818707291305 86.6019314789793 67.2991176604426 90.8977359134338 102.348516005434 88.0289483813279 103.643971873886 98.5879977671136 97.3470272537084 111.915109915772 92.9113993091377 103.169882968018 110.198189522493 72.9139698377229 79.8705866773838 104.591131841638 101.901795712655 103.377496819663 93.439342208419 102.55256104604 92.1299189859729 105.999413176108 96.8178672976017 95.4216862651708 97.6402191646998 71.5470468495407 77.5319867180807 99.6364298215087 92.0075225893965 91.5368277032381 91.6138259271334 108.093957808963 106.490640497183 122.741633195984 95.461137416616 114.148588880268 110.097529031649 73.9064840729284 86.1798039568196 107.647865440662 105.113291013346 104.514314193171 112.511959462406 123.241985203479 102.902008270581 121.971596064458 117.308724268692 105.803274518154 117.093555752423 98.9950648814342 85.2960525471347 99.9730205262565 118.153382081951 110.371937131195 103.118229874138 117.58752776123 98.5438955177171 106.903872124514 95.3897314368759 77.9181389047334 84.022253894269 76.0422868858287 88.0712327254603 101.031012499396 105.50812413517 101.025595804721 92.8072750426982 113.53011527219 103.59457438122 90.9932519206738 100.918507054053 85.5874605687344 78.0962794389584 72.1653714720009 83.4102964307704 94.7277380988951 107.445535773764 103.310495706 92.7993395946857 108.409151213126 97.4079938133836 105.333261881669 101.914408178071 81.0803114088708 107.113938807643 73.4849882739668 87.9147079342274 105.114264147561 111.035382668707 101.42226397426 95.1992813427444 101.900938098896 98.8564167108761 99.6300187937924 99.9945846681131 86.1938081275511 97.2679462597547 63.1251951753972 85.6763315826164 107.600877227343 111.00181018635 103.42963156476 95.8313292424415 107.177501551287 99.9889781785077 111.998657514779 91.5344638136096 84.7726514239297 84.8888116014246 73.7390166709872 89.2367506751578 105.049678426851 117.752440366701 112.703987807521 94.241719935219 109.877627865849 100.48107736391 115.510429041288 102.240477932526 82.5517159399495 96.5556193924643 71.7056505328477 86.3089143776366 94.9126053361649 109.754057429957 107.207675530999 94.4144735346679 109.078873494558 99.9388952156443 107.554035746317 94.3032923729872 83.8069993534152 93.5400667579405 79.701630511581 77.9221672454562 102.765560515023 122.938031748493 110.206275009514 97.5942528140621 100.848991382275 100.381837514235 113.52821818318 87.7740990528982 73.4716209324879 83.7041131605637 71.0163703234852 73.159829679048 103.436801877642 109.242968909014 107.917521618166 101.402684814328 109.718557119276 110.049415277592 115.186550229683 96.7506241669292 81.1229900411896 97.5833199812884 75.9194054468645 81.0197176398957 100.433128608069 107.952042998008 113.13712451991 111.127123971294 109.293615340261 111.085890630258 115.940323188397 89.9170140135963 90.4365088991086 86.3758239809025 69.8788939780673 77.0798789842705 97.7353346042603 105.494918164668 110.01510002909 102.289742174628 101.758500978155 98.8347083430547 110.379969991762 91.7984225216634 88.6509542104332 94.7871504141721 74.118998023363 74.40587393796 87.3142894625925 101.051546599241 99.2291813167404 84.05796443824 100.798328691175 101.909125442634 100.78353187295 91.8032923093955 83.743375246778 93.6445112675731 81.5890555101104 73.8210340587942 94.6470011751538 112.096050185296 98.8943935588751 90.1380247895312 107.36097327728 101.706561282977 109.146422905344 95.4239444118732 84.0517254271071 86.851478357745 83.0610316848365 70.5683352300347 96.4699524532735 107.77919479982 98.8943935588751 90.1380247895312</data>
+                    <metaData>
+                        <property name="@source" value="Txt"/>
+                        <property name="@id" value="demetra://tsprovider/Txt/20111201/SERIES?datePattern=dd%2FMM%2Fyyyy&amp;delimiter=SEMICOLON&amp;file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4.csv#seriesIndex=26"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec2</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="types">
+        <strings>
+            <items>AO LS TC</items>
+        </strings>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="mauto">
+                        <string>FTEST</string>
+                    </item>
+                    <item name="option">
+                        <string>TD7</string>
+                    </item>
+                    <item name="leapyear">
+                        <string>LeapYear</string>
+                    </item>
+                </subset>
+            </item>
+            <item name="easter">
+                <subset>
+                    <item name="type">
+                        <string>IncludeEaster</string>
+                    </item>
+                    <item name="test">
+                        <boolean>true</boolean>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Log</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="phi">
+        <params>
+            <coef type="Estimated">
+                <value>-0.15225708230552057</value>
+            </coef>
+            <coef type="Estimated">
+                <value>-0.10603104211855195</value>
+            </coef>
+            <coef type="Estimated">
+                <value>-0.2880473910834451</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.5076530052808873</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="pftd">
+                        <double>0.0</double>
+                    </item>
+                    <item name="option">
+                        <string>TD2</string>
+                    </item>
+                    <item name="tdcoef">
+                        <params>
+                            <coef type="Estimated">
+<value>0.007154297877129393</value>
+                            </coef>
+                        </params>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier1">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2011-01-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2011-01-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>0.1497545097120332</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier2">
+        <subset>
+            <item name="type">
+                <string>LS</string>
+            </item>
+            <item name="pos">
+                <string>2012-08-01</string>
+            </item>
+            <item name="name">
+                <string>LS (2012-08-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-0.12873407704405138</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Trend</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+    <item name="outlier3">
+        <subset>
+            <item name="type">
+                <string>AO</string>
+            </item>
+            <item name="pos">
+                <string>2013-05-01</string>
+            </item>
+            <item name="name">
+                <string>AO (2013-05-01)</string>
+            </item>
+            <item name="coef">
+                <param type="Estimated">
+                    <value>-0.17909428907847028</value>
+                </param>
+            </item>
+            <item name="attribute1">
+                <strings>
+                    <items>regeffect Irregular</items>
+                </strings>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Good</string>
+            </item>
+        </subset>
+    </item>
+    <item name="sa9">
+        <subset>
+            <item name="name">
+                <string>RF1086 (frozen)</string>
+            </item>
+            <item name="ts">
+                <ts name="RF1086 (frozen)" source="" identifier="6a490843-1f27-45d7-b4ec-b3572fd65e6b">
+                    <freq>12</freq>
+                    <firstYear>1990</firstYear>
+                    <firstPeriod>1</firstPeriod>
+                    <data>40.9794701496685 38.1194632916423 45.2506589831311 50.6080299696339 51.7757182576434 51.717372408016 45.4013279262371 34.6726471087375 45.7271633064411 44.4125962896863 44.3241413385307 27.169540272 41.0765879012932 49.7639630814413 53.8240495108021 58.0546199543482 50.9895230446614 50.1401193271643 47.5586883007786 31.8711456449387 43.3408790841764 43.7283270550902 39.397765939678 26.7806973122533 37.3162618034513 37.7785128808743 45.8977194121816 46.6077038208058 52.7723604045662 54.833971856168 44.3506172905605 34.5261236964217 38.7246269242824 42.3907144127597 35.1549581036945 36.9881138082578 38.4711556236529 28.8771774172591 36.3511093785159 36.9902266379634 33.5911062278142 49.7867234625833 39.6015353510892 33.0024194874004 35.187587920478 34.6318606783402 32.8883453367942 37.6036904601747 36.7133533255064 27.5556758582961 33.2014946322066 30.2158542194583 37.991509143196 47.2142708843197 43.6365097219167 50.4212726246442 38.0302731142535 34.5578637755452 35.9291930055168 35.3534743626283 39.8063402291067 34.8232250850014 39.2601409131919 44.1531040365576 42.8564741693544 37.9656396218912 39.7574819307325 39.4987365870297 37.6813269293799 38.8767224661815 40.341650715652 35.2044159973178 47.2613039029291 44.9296200935576 41.956147078917 52.8190955238127 43.4368412277417 42.6488392740859 52.1516035638596 43.8031517926768 47.2049518244657 52.6117253001351 42.0623047921425 50.3434274973223 54.7918527907196 48.3968921322761 50.448034156583 60.6395019269795 49.218578063574 43.9089903266364 51.4524984630462 42.8528319847842 41.3383326690173 51.2582608193156 43.0969406333169 47.0140638007816 58.4850956965183 41.3472408482268 49.8372670130198 56.3925052978645 48.3359407376506 53.3261586619989 60.3371094912593 39.4992775543077 44.6116389135722 45.9199884496816 48.153019802592 50.1152782214864 51.7662623630663 37.6147422482569 49.4158432317627 49.7273861898191 49.4491843097675 49.6390420457532 50.5662732863425 50.1894232309471 46.0043356418462 45.673610149113 48.3768159318955 48.0323390929986 52.6758436888168 44.652990489846 53.7913158442534 45.151949489256 54.934868214976 47.6949321100713 49.0155801478455 44.7969944023359 45.0758711681183 48.3271763683034 50.3041917888853 41.3742710335819 55.5099075560499 46.3786262320378 53.6787990084181 53.6193003851091 68.5580412861595 47.0129623984687 53.3309079862161 50.0167909684843 48.4841013743641 56.1070538875736 53.1234337998815 49.8598262309701 65.491021036479 52.6617402586079 61.4993513168878 60.8920901091671 54.0830769388701 48.2640388175383 63.7878709702907 54.7785025555048 49.7442454466464 55.68688937602 50.2022119216651 55.9349254357585 60.9045053504661 48.6214798622369 62.3090801888617 54.4432691990242 64.01609250811 59.9276340280733 62.6778885509969 56.1736125320135 56.0811149429691 62.3413204525226 57.8527157755867 66.0435997468141 67.7686223382667 58.7201438115532 69.8385935325173 71.1652989786171 67.4876427709998 69.6276202062257 70.5071233033449 65.3205330829141 65.7104707436408 65.8832020805109 63.5755812071988 79.0848805726971 73.9174519055524 56.4646952393039 77.0059526858886 68.4827804981386 77.1783330235941 71.1828865262553 72.0760443789605 77.6556625187706 71.4375834857055 65.3979637504435 63.4238675433941 70.0700703339856 71.0848498642233 62.1909119573611 77.963986825286 76.2079095100464 90.7001544341889 78.4979545099663 77.0740509878871 76.5064753327134 76.6390776953151 77.2049814005702 75.734097674526 71.2400305682047 83.5487887526046 71.1665267531167 86.6738986636244 85.1693018684092 92.9577932237413 80.8994303597505 84.6485321908122 87.4214788914742 74.9790392998495 79.9834206372758 81.0642907306687 72.8979526253241 87.3434237087971 71.5429258151949 72.4347383716711 84.8563373782959 82.9013260985087 76.4666522719203 84.7691596639462 79.2343976115225 78.2082336414985 75.8661751400269 68.0076527463938 75.5959379309184 83.832277843534 69.1416058327482 79.3427562367134 81.3936428489088 79.6341968289505 76.7194405669213 72.3629326449297 82.1076363083269 76.8231610906805 76.5678317981454 75.1163707766928 85.3257332675638 85.2017065710084 75.4760456583983 84.4310191167548 81.6676470153556 82.9726164292049 77.3631894443411 81.9530482422199 88.8551285785121 83.1412117064566 88.0432073556175 86.9074883766972 90.1028615220021 100.138206690815 87.1353336404585 98.5439694336542 90.907639379369 96.629125673253 82.9109411960682 90.7088815584415 93.5408020090834 86.6292420048505 84.2958496281483 80.6676561381024 100.560020813473 91.0941386966118 75.237411762387 88.774334368359 82.4121537845913 86.3245872920376 86.1666790515049 91.2183314220638 83.9114159149089 84.1056073129447 93.893203962407 87.6020198202029 95.2659676884618 98.5097176011938 82.5104396006418 90.307446764615 100.16187686692 96.2975755064663 82.1485658105904 99.5652437536632 96.216407805372 86.6347900706948 96.5119172355391 75.3854691239682 98.0115644489212 94.7496859150434 83.0401802144074 83.0917444191403 96.8702344463737 86.7604577066154 81.9885575277051 94.3889177058458 86.7478940708063 94.4505794604904 92.1016357105149 79.6331840613716 96.7889155854884 88.1865734496833 80.2458815074134 94.3969436863548 91.2608251045012 86.2162749643049 87.6509587541681 90.4975785018672 79.4803461964018 92.263386359549 86.2544437791016 82.5750799080099 100.194804864457 87.9833418878154 78.1583876931254 100.631892075024 90.693729327648 87.8170488354627 84.7506445231882 85.2910968105878 98.369543926525 97.3639854497026 90.8351903200095 87.8839533939869 97.5631222518088 90.3633493556115 79.4606746099242 97.5639781207499 82.9363138447816 89.9100828910441 91.7500966143791 87.4136111576549 92.4921989721492 91.1420865757521 88.9782074776285 86.8722027038093 82.1508869525795 98.856598114267 82.6821855634927 98.6785397740438 92.7879514838695 92.1579770607976 86.6451189085047 85.3421973316897 87.1182166373861 83.293591777925 84.303735280666 83.2228253135372 86.6340041050312 93.6447695502238 96.8496193437967 95.1080174162456 97.9135328151129 97.6524677177935 88.9550325439829 98.8039390587235 91.4601203338953 90.6688688184658 94.6186103338555 89.9991962067127 93.3882361792584 104.009493184258 100.155893252716 114.558822399931 106.276110544057 103.881710497538 110.07833770867 93.6749980167301 102.28777978015 110.750435437441 100.640554777382 93.6886844775011 104.140843123567 98.5279978553696 92.9805793632671 116.194694134513 100.59700236342 102.08528669022 90.2349104169101 96.6953308797658 101.453288346062 102.154225310403 96.5883987263608 99.9525783672572 102.535707546451 99.9056237510572 91.9007325613613 112.9510384178 97.7282786958312 100.691019550128 89.4539704824619 99.8790197127689 102.505298802227 100.717086067376 102.361625807198 107.254406776218 108.006026718235 111.807320947691 99.841912269789 112.260277515999 101.910528767459 106.159070490397 94.2454510877691 95.0114915930799 101.357396476011 94.6018644801299 93.9538463656062 100.187552772342 92.1308163830102 98.910240005908 95.3958748806605 89.8419339289638 95.6071030923419 94.0831256966212 89.6152432976695 94.0096479942723 89.7346735986945 90.8021278611726 103.754356725641 96.7299620895068 93.5422390739277 92.8211412587741 90.8306968917236 99.7048282309747 86.0656609223658 87.3275748045466 83.0422582740606 91.3379716959818 81.746509457978 84.5579616412881 96.7274293032461 96.7299620895068 93.5422390739277</data>
+                    <metaData>
+                        <property name="@source" value="Txt"/>
+                        <property name="@id" value="demetra://tsprovider/Txt/20111201/SERIES?datePattern=dd%2FMM%2Fyyyy&amp;delimiter=SEMICOLON&amp;file=C%3A%5CUsers%5CYWYD5I%5CDocuments%5CESTP_Beginner_SA%5CESTP-SA-Dec-2026%5Cdata%5CIPI_nace4.csv#seriesIndex=27"/>
+                        <property name="@timestamp" value="2026-12-02"/>
+                    </metaData>
+                </ts>
+            </item>
+            <item name="domainspec">
+                <string>spec2</string>
+            </item>
+            <item name="estimationspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="types">
+        <strings>
+            <items>AO LS TC</items>
+        </strings>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="mauto">
+                        <string>FTEST</string>
+                    </item>
+                    <item name="option">
+                        <string>TD7</string>
+                    </item>
+                    <item name="leapyear">
+                        <string>LeapYear</string>
+                    </item>
+                </subset>
+            </item>
+            <item name="easter">
+                <subset>
+                    <item name="type">
+                        <string>IncludeEaster</string>
+                    </item>
+                    <item name="test">
+                        <boolean>true</boolean>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="pointspec">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="arima">
+<subset>
+    <item name="period">
+        <integer>12</integer>
+    </item>
+    <item name="d">
+        <integer>1</integer>
+    </item>
+    <item name="theta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.6886046090645429</value>
+            </coef>
+        </params>
+    </item>
+    <item name="bd">
+        <integer>1</integer>
+    </item>
+    <item name="btheta">
+        <params>
+            <coef type="Estimated">
+                <value>-0.6638779198335875</value>
+            </coef>
+        </params>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="pftd">
+                        <double>0.0</double>
+                    </item>
+                    <item name="option">
+                        <string>TD2</string>
+                    </item>
+                    <item name="tdcoef">
+                        <params>
+                            <coef type="Estimated">
+<value>0.6541072167316427</value>
+                            </coef>
+                        </params>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="quality">
+                <string>Good</string>
+            </item>
+        </subset>
+    </item>
+    <item name="domainspecs">
+        <subset>
+            <item name="spec1">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>x13</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="regarima">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>regarima</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="basic">
+<subset>
+    <item name="frequency">
+        <integer>12</integer>
+    </item>
+</subset>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="ao">
+        <double>0.0</double>
+    </item>
+    <item name="ls">
+        <double>0.0</double>
+    </item>
+    <item name="tc">
+        <double>0.0</double>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="tradingdays">
+        <subset>
+            <item name="autopval1">
+                <double>0.0</double>
+            </item>
+            <item name="autopval2">
+                <double>0.0</double>
+            </item>
+            <item name="option">
+                <string>TD7</string>
+            </item>
+            <item name="leapyear">
+                <string>LeapYear</string>
+            </item>
+            <item name="test">
+                <string>Remove</string>
+            </item>
+        </subset>
+    </item>
+    <item name="easter">
+        <subset>
+            <item name="type">
+                <string>Easter</string>
+            </item>
+            <item name="param">
+                <integer>8</integer>
+            </item>
+            <item name="test">
+                <string>Add</string>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+            <item name="spec2">
+                <subset>
+                    <item name="algorithm">
+                        <method version="3.0.0">
+                            <name>tramoseats</name>
+                            <family>Seasonal adjustment</family>
+                        </method>
+                    </item>
+                    <item name="tramo">
+                        <subset>
+                            <item name="algorithm">
+<method version="3.0.0">
+    <name>tramo</name>
+    <family>Modelling</family>
+</method>
+                            </item>
+                            <item name="frequency">
+<integer>12</integer>
+                            </item>
+                            <item name="transform">
+<subset>
+    <item name="function">
+        <string>Auto</string>
+    </item>
+</subset>
+                            </item>
+                            <item name="automdl">
+<subset/>
+                            </item>
+                            <item name="outlier">
+<subset>
+    <item name="types">
+        <strings>
+            <items>AO LS TC</items>
+        </strings>
+    </item>
+</subset>
+                            </item>
+                            <item name="regression">
+<subset>
+    <item name="calendar">
+        <subset>
+            <item name="td">
+                <subset>
+                    <item name="mauto">
+                        <string>FTEST</string>
+                    </item>
+                    <item name="option">
+                        <string>TD7</string>
+                    </item>
+                    <item name="leapyear">
+                        <string>LeapYear</string>
+                    </item>
+                </subset>
+            </item>
+            <item name="easter">
+                <subset>
+                    <item name="type">
+                        <string>IncludeEaster</string>
+                    </item>
+                    <item name="test">
+                        <boolean>true</boolean>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</subset>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+</informationSet>
