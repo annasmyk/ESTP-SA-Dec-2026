@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<informationSet xmlns="ec/tss.core">
+    <item name="algorithm">
+        <method version="3.0.0">
+            <name>x13</name>
+            <family>Seasonal adjustment</family>
+        </method>
+    </item>
+    <item name="regarima">
+        <subset>
+            <item name="algorithm">
+                <method version="3.0.0">
+                    <name>regarima</name>
+                    <family>Modelling</family>
+                </method>
+            </item>
+            <item name="basic">
+                <subset>
+                    <item name="frequency">
+                        <integer>12</integer>
+                    </item>
+                </subset>
+            </item>
+            <item name="transform">
+                <subset>
+                    <item name="function">
+                        <string>Auto</string>
+                    </item>
+                </subset>
+            </item>
+            <item name="automdl">
+                <subset/>
+            </item>
+            <item name="outlier">
+                <subset>
+                    <item name="ao">
+                        <double>0.0</double>
+                    </item>
+                    <item name="ls">
+                        <double>0.0</double>
+                    </item>
+                    <item name="tc">
+                        <double>0.0</double>
+                    </item>
+                </subset>
+            </item>
+            <item name="regression">
+                <subset>
+                    <item name="tradingdays">
+                        <subset>
+                            <item name="autopval1">
+<double>0.0</double>
+                            </item>
+                            <item name="autopval2">
+<double>0.0</double>
+                            </item>
+                            <item name="autoadjust">
+<boolean>false</boolean>
+                            </item>
+                            <item name="user">
+<strings>
+    <items>Vars-1.reg_cjo_m
+LY Vars-1.reg_cjo_m
+REG6_Lundi Vars-1.reg_cjo_m
+REG6_Mardi Vars-1.reg_cjo_m
+REG6_Mercredi Vars-1.reg_cjo_m
+REG6_Jeudi Vars-1.reg_cjo_m
+REG6_Vendredi Vars-1.reg_cjo_m
+REG6_Samedi</items>
+</strings>
+                            </item>
+                        </subset>
+                    </item>
+                    <item name="outlier1">
+                        <subset>
+                            <item name="type">
+<string>AO</string>
+                            </item>
+                            <item name="pos">
+<string>2020-04-01</string>
+                            </item>
+                            <item name="name">
+<string>AO.2020-04-01</string>
+                            </item>
+                        </subset>
+                    </item>
+                    <item name="outlier2">
+                        <subset>
+                            <item name="type">
+<string>AO</string>
+                            </item>
+                            <item name="pos">
+<string>2020-05-01</string>
+                            </item>
+                            <item name="name">
+<string>AO.2020-05-01</string>
+                            </item>
+                        </subset>
+                    </item>
+                    <item name="outlier3">
+                        <subset>
+                            <item name="type">
+<string>AO</string>
+                            </item>
+                            <item name="pos">
+<string>2020-06-01</string>
+                            </item>
+                            <item name="name">
+<string>AO.2020-06-01</string>
+                            </item>
+                        </subset>
+                    </item>
+                </subset>
+            </item>
+        </subset>
+    </item>
+    <item name="x11">
+        <subset>
+            <item name="seasonalma">
+                <strings>
+                    <items>Msr Msr Msr Msr Msr Msr Msr Msr Msr Msr Msr Msr</items>
+                </strings>
+            </item>
+            <item name="fcasts">
+                <integer>-1</integer>
+            </item>
+        </subset>
+    </item>
+</informationSet>
