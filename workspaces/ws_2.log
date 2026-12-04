@@ -1,19 +1,34 @@
 Refreshing data
 Opening...
 IPI_nace4
-RF0899
+RF1011
+ processed
+IPI_nace4
+RF0610
+ processed
+IPI_nace4
+RF0620
  processed
 IPI_nace4
 RF0811
  processed
 IPI_nace4
-RF0893
- processed
-IPI_nace4
 RF1012
  processed
 IPI_nace4
-RF1011
+RF0893
+ processed
+IPI_nace4
+RF0812
+ processed
+IPI_nace4
+RF1013
+ processed
+IPI_nace4
+RF0899
+ processed
+IPI_nace4
+RF1041
  processed
 IPI_nace4
 RF1020
@@ -22,31 +37,13 @@ IPI_nace4
 RF1032
  processed
 IPI_nace4
-RF1041
+RF1042
  processed
 IPI_nace4
 RF1051
  processed
 IPI_nace4
-RF1042
- processed
-IPI_nace4
-RF0812
- processed
-IPI_nace4
 RF1061
- processed
-IPI_nace4
-RF1062
- processed
-IPI_nace4
-RF0620
- processed
-IPI_nace4
-RF1072
- processed
-IPI_nace4
-RF1013
  processed
 IPI_nace4
 RF1073
@@ -55,70 +52,70 @@ IPI_nace4
 RF1082
  processed
 IPI_nace4
-RF0610
- processed
-IPI_nace4
-RF1086
- processed
-IPI_nace4
-RF1089
- processed
-IPI_nace4
-RF1091
- processed
-IPI_nace4
 RF1031
  processed
 IPI_nace4
-RF1092
+RF1062
  processed
 IPI_nace4
-RF1101
- processed
-IPI_nace4
-RF1085
- processed
-IPI_nace4
-RF1105
- processed
-IPI_nace4
-RF1102
- processed
-IPI_nace4
-RF1081
- processed
-IPI_nace4
-RF1107
- processed
-IPI_nace4
-RF1310
- processed
-IPI_nace4
-RF1106
- processed
-IPI_nace4
-RF1320
- processed
-IPI_nace4
-RF1391
- processed
-IPI_nace4
-RF1330
- processed
-IPI_nace4
-RF1392
- processed
-IPI_nace4
-RF1052
+RF1072
  processed
 IPI_nace4
 RF1039
  processed
 IPI_nace4
-RF1399
+RF1081
+ processed
+IPI_nace4
+RF1086
+ processed
+IPI_nace4
+RF1085
+ processed
+IPI_nace4
+RF1052
+ processed
+IPI_nace4
+RF1101
+ processed
+IPI_nace4
+RF1102
+ processed
+IPI_nace4
+RF1089
+ processed
+IPI_nace4
+RF1105
+ processed
+IPI_nace4
+RF1091
+ processed
+IPI_nace4
+RF1107
+ processed
+IPI_nace4
+RF1083
+ processed
+IPI_nace4
+RF1092
+ processed
+IPI_nace4
+RF1310
+ processed
+IPI_nace4
+RF1330
+ processed
+IPI_nace4
+RF1106
+ processed
+IPI_nace4
+RF1391
  processed
 IPI_nace4
 RF1395
+ processed
+IPI_nace4
+RF1399
  processed
 IPI_nace4
 RF1412
@@ -127,40 +124,40 @@ IPI_nace4
 RF1413
  processed
 IPI_nace4
-RF1083
- processed
-IPI_nace4
-RF1200
- processed
-IPI_nace4
-RF1431
- processed
-IPI_nace4
 RF1414
  processed
 IPI_nace4
-RF1512
+RF1392
  processed
 IPI_nace4
 RF1419
  processed
 IPI_nace4
+RF1431
+ processed
+IPI_nace4
+RF1200
+ processed
+IPI_nace4
+RF1512
+ processed
+IPI_nace4
 RF1621
  processed
 IPI_nace4
-RF1439
- processed
-IPI_nace4
-RF1623
+RF1511
  processed
 IPI_nace4
 RF1624
  processed
 IPI_nace4
-RF1520
+RF1320
  processed
 IPI_nace4
-RF1711
+RF1623
+ processed
+IPI_nace4
+RF1439
  processed
 IPI_nace4
 RF1712
@@ -169,16 +166,16 @@ IPI_nace4
 RF1722
  processed
 IPI_nace4
-RF1511
+RF1711
  processed
 IPI_nace4
-RF1721
+RF1723
  processed
 IPI_nace4
 RF1724
  processed
 IPI_nace4
-RF1723
+RF1721
  processed
 IPI_nace4
 RF1812
@@ -199,886 +196,452 @@ IPI_nace4
 RF1629
  processed
 IPI_nace4
-RF2015
- processed
-IPI_nace4
 RF2014
  processed
 IPI_nace4
-RF2016
- processed
-IPI_nace4
-RF2020
- processed
-IPI_nace4
-RF2030
- processed
-IPI_nace4
-RF2041
+RF2015
  processed
 IPI_nace4
 RF2017
  processed
 IPI_nace4
-RF2042
- processed
-IPI_nace4
-RF2052
- processed
-IPI_nace4
-RF2059
- processed
-IPI_nace4
-RF2053
- processed
-IPI_nace4
-RF2060
- processed
-IPI_nace4
-RF2051
- processed
-IPI_nace4
-RF2211
- processed
-IPI_nace4
-RF2120
- processed
-IPI_nace4
-RF2219
- processed
-IPI_nace4
-RF2222
- processed
-IPI_nace4
-RF2223
- processed
-IPI_nace4
-RF2229
- processed
-IPI_nace4
-RF2221
- processed
-IPI_nace4
-RF2110
- processed
-IPI_nace4
-RF1813
- processed
-IPI_nace4
-RF2313
- processed
-IPI_nace4
-RF2311
- processed
-IPI_nace4
-RF2312
- processed
-IPI_nace4
-RF2320
- processed
-IPI_nace4
-RF2319
- processed
-IPI_nace4
-RF2332
- processed
-IPI_nace4
-RF2314
- processed
-IPI_nace4
-RF2341
- processed
-IPI_nace4
-RF2331
- processed
-IPI_nace4
-RF2351
- processed
-IPI_nace4
-RF2342
- processed
-IPI_nace4
-RF2363
- processed
-IPI_nace4
-RF2361
- processed
-IPI_nace4
-RF2362
- processed
-IPI_nace4
-RF2399
- processed
-IPI_nace4
-RF2391
- processed
-IPI_nace4
-RF2420
- processed
-IPI_nace4
-RF2410
- processed
-IPI_nace4
-RF2433
- processed
-IPI_nace4
-RF2434
- processed
-IPI_nace4
-RF2442
- processed
-IPI_nace4
-RF2443
- processed
-IPI_nace4
-RF2431
- processed
-IPI_nace4
-RF2444
- processed
-IPI_nace4
-RF2432
- processed
-IPI_nace4
-RF2445
- processed
-IPI_nace4
-RF2451
- processed
-IPI_nace4
-RF2452
- processed
-IPI_nace4
-RF1071
- processed
-IPI_nace4
-RF2511
- processed
-IPI_nace4
-RF2529
- processed
-IPI_nace4
-RF2454
- processed
-IPI_nace4
-RF2521
- processed
-IPI_nace4
-RF2512
- processed
-IPI_nace4
-RF2540
- processed
-IPI_nace4
-RF2453
- processed
-IPI_nace4
-RF2550
- processed
-IPI_nace4
-RF2561
- processed
-IPI_nace4
-RF2571
- processed
-IPI_nace4
-RF2572
- processed
-IPI_nace4
-RF2562
- processed
-IPI_nace4
-RF2573
- processed
-IPI_nace4
-RF2591
- processed
-IPI_nace4
-RF2593
- processed
-IPI_nace4
-RF2592
- processed
-IPI_nace4
-RF2594
- processed
-IPI_nace4
-RF2599
- processed
-IPI_nace4
-RF2612
- processed
-IPI_nace4
-RF2620
- processed
-IPI_nace4
-RF2530
- processed
-IPI_nace4
-RF2640
- processed
-IPI_nace4
-RF2611
- processed
-IPI_nace4
-RF2651
- processed
-IPI_nace4
-RF2630
- processed
-IPI_nace4
-RF2652
- processed
-IPI_nace4
-RF2711
- processed
-IPI_nace4
-RF2670
- processed
-IPI_nace4
-RF2712
- processed
-IPI_nace4
-RF2720
- processed
-IPI_nace4
-RF2731
- processed
-IPI_nace4
-RF2732
- processed
-IPI_nace4
-RF2740
- processed
-IPI_nace4
-RF2752
- processed
-IPI_nace4
-RF2733
- processed
-IPI_nace4
-RF2790
- processed
-IPI_nace4
-RF2660
- processed
-IPI_nace4
-RF2813
- processed
-IPI_nace4
-RF2814
- processed
-IPI_nace4
-RF2812
- processed
-IPI_nace4
-RF2821
- processed
-IPI_nace4
-RF2815
- processed
-IPI_nace4
-RF2822
- processed
-IPI_nace4
-RF2823
- processed
-IPI_nace4
-RF2829
- processed
-IPI_nace4
-RF2841
- processed
-IPI_nace4
-RF2825
- processed
-IPI_nace4
-RF2830
- processed
-IPI_nace4
-RF2891
- processed
-IPI_nace4
-RF2893
- processed
-IPI_nace4
-RF2894
- processed
-IPI_nace4
-RF2895
- processed
-IPI_nace4
-RF2892
- processed
-IPI_nace4
-RF2896
- processed
-IPI_nace4
-RF2910
- processed
-IPI_nace4
-RF2931
- processed
-IPI_nace4
-RF2899
- processed
-IPI_nace4
-RF3011
- processed
-IPI_nace4
-RF2932
- processed
-IPI_nace4
-RF2811
- processed
-IPI_nace4
-RF3030
- processed
-IPI_nace4
-RF3012
- processed
-IPI_nace4
-RF2920
- processed
-IPI_nace4
-RF3020
- processed
-IPI_nace4
-RF3091
- processed
-IPI_nace4
-RF3092
- processed
-IPI_nace4
-RF3103
- processed
-IPI_nace4
-RF3109
- processed
-IPI_nace4
-RF3250
- processed
-IPI_nace4
-RF3101
- processed
-IPI_nace4
-RF2751
- processed
-IPI_nace4
-RF3299
- processed
-IPI_nace4
-RF3312
- processed
-IPI_nace4
-RF1393
- processed
-IPI_nace4
-RF3315
- processed
-IPI_nace4
-RF3314
- processed
-IPI_nace4
-RF3311
- processed
-IPI_nace4
-RF3320
- processed
-IPI_nace4
-RF3316
- processed
-IPI_nace4
-RF3512
- processed
-IPI_nace4
-RF3313
- processed
-IPI_nace4
-RF3513
- processed
-IPI_nace4
-RF3514
- processed
-IPI_nace4
-RF3523
- processed
-IPI_nace4
-RF3522
- processed
-IPI_nace4
-RF3600
- processed
-IPI_nace4
-E4200Y1
- processed
-IPI_nace4
-RF3511
- processed
-IPI_nace4
-E4100Y1
- processed
-IPI_nace4
-RF3230
- processed
-IPI_nace4
-E4300Y1
- processed
-IPI_nace4
-RF1396
- processed
-IPI_nace4
-RF3212
- processed
-IPI_nace4
-RF3102
- processed
-IPI_nace4
-RF1729
- processed
-Flushing bundle...
-Generate Output
-Csv matrix
-generated
-csv
-generated
-Csv Arrays
-generated
-Saving new processing...
-Refreshing data
-Opening...
-RF0893
- processed
-RF0610
- processed
-RF0812
- processed
-RF0899
- processed
-RF1011
- processed
-RF0811
- processed
-RF0620
- processed
-RF1012
- processed
-RF1041
- processed
-RF1051
- processed
-RF1031
- processed
-RF1042
- processed
-RF1039
- processed
-RF1032
- processed
-RF1062
- processed
-RF1061
- processed
-RF1052
- processed
-RF1072
- processed
-RF1084
- processed
-RF1082
- processed
-RF1013
- processed
-RF1073
- processed
-RF1081
- processed
-RF1085
- processed
-RF1086
- processed
-RF1083
- processed
-RF1089
- processed
-RF1092
- processed
-RF1101
- processed
-RF1102
- processed
-RF1091
- processed
-RF1107
- processed
-RF1200
- processed
-RF1106
- processed
-RF1105
- processed
-RF1310
- processed
-RF1391
- processed
-RF1330
- processed
-RF1395
- processed
-RF1399
- processed
-RF1392
- processed
-RF1413
- processed
-RF1414
- processed
-RF1412
- processed
-RF1431
- processed
-RF1419
- processed
-RF1511
- processed
-RF1512
- processed
-RF1621
- processed
-RF1439
- processed
 RF1520
  processed
-RF1623
- processed
-RF1624
- processed
-RF1071
- processed
-RF1020
- processed
-RF1711
- processed
-RF1712
- processed
-RF1629
- processed
-RF1722
- processed
-RF1320
- processed
-RF1724
- processed
-RF1721
- processed
-RF1723
- processed
-RF1812
- processed
-RF1920
- processed
-RF2011
- processed
-RF2013
- processed
-RF2014
- processed
-RF2012
- processed
-RF2015
- processed
+IPI_nace4
 RF2016
  processed
+IPI_nace4
 RF2020
  processed
-RF2041
- processed
+IPI_nace4
 RF2030
  processed
-RF2017
+IPI_nace4
+RF2041
  processed
+IPI_nace4
 RF2042
  processed
-RF2052
- processed
-RF2059
- processed
-RF2053
- processed
-RF2060
- processed
+IPI_nace4
 RF2051
  processed
-RF2110
+IPI_nace4
+RF2059
  processed
+IPI_nace4
+RF2052
+ processed
+IPI_nace4
+RF2053
+ processed
+IPI_nace4
 RF2120
  processed
+IPI_nace4
+RF2060
+ processed
+IPI_nace4
 RF2211
  processed
-RF2222
- processed
+IPI_nace4
 RF2219
  processed
-RF1393
- processed
+IPI_nace4
 RF2221
  processed
-RF2229
+IPI_nace4
+RF2110
  processed
-RF2311
- processed
+IPI_nace4
 RF2223
  processed
-RF2312
+IPI_nace4
+RF2222
  processed
+IPI_nace4
+RF2311
+ processed
+IPI_nace4
+RF2229
+ processed
+IPI_nace4
 RF2313
  processed
-RF1813
- processed
-RF2320
- processed
+IPI_nace4
 RF2314
  processed
+IPI_nace4
+RF2312
+ processed
+IPI_nace4
 RF2319
  processed
+IPI_nace4
+RF2320
+ processed
+IPI_nace4
 RF2332
  processed
+IPI_nace4
 RF2331
  processed
+IPI_nace4
 RF2341
  processed
-RF2342
- processed
-RF2362
- processed
-RF2363
- processed
-RF2391
- processed
+IPI_nace4
 RF2351
  processed
-RF2399
- processed
-RF2410
- processed
-RF2420
- processed
+IPI_nace4
 RF2361
  processed
-RF2434
+IPI_nace4
+RF2342
  processed
-RF2442
+IPI_nace4
+RF2362
  processed
-RF2432
+IPI_nace4
+RF2363
  processed
+IPI_nace4
+RF2391
+ processed
+IPI_nace4
+RF2399
+ processed
+IPI_nace4
+RF2410
+ processed
+IPI_nace4
+RF2420
+ processed
+IPI_nace4
 RF2433
  processed
-RF2445
+IPI_nace4
+RF2434
  processed
-RF2451
+IPI_nace4
+RF2432
  processed
+IPI_nace4
+RF2442
+ processed
+IPI_nace4
 RF2444
  processed
-RF1396
+IPI_nace4
+RF1813
  processed
-RF2452
+IPI_nace4
+RF2445
  processed
+IPI_nace4
+RF2451
+ processed
+IPI_nace4
 RF2443
  processed
-RF2453
+IPI_nace4
+RF2452
  processed
+IPI_nace4
 RF2511
  processed
-RF2454
- processed
+IPI_nace4
 RF2512
  processed
-RF2540
+IPI_nace4
+RF2454
  processed
+IPI_nace4
 RF2431
  processed
-RF2529
- processed
-RF2550
- processed
+IPI_nace4
 RF2521
  processed
-RF2530
+IPI_nace4
+RF2529
  processed
-RF2573
+IPI_nace4
+RF2540
  processed
-RF2562
- processed
-RF2571
- processed
-RF2572
- processed
-RF2591
- processed
-RF2592
- processed
+IPI_nace4
 RF2561
  processed
-RF2594
+IPI_nace4
+RF2550
  processed
+IPI_nace4
+RF2562
+ processed
+IPI_nace4
+RF2453
+ processed
+IPI_nace4
+RF2571
+ processed
+IPI_nace4
+RF2572
+ processed
+IPI_nace4
+RF2530
+ processed
+IPI_nace4
+RF2573
+ processed
+IPI_nace4
+RF2591
+ processed
+IPI_nace4
 RF2593
  processed
-RF2620
+IPI_nace4
+RF2594
  processed
-RF2640
+IPI_nace4
+RF2592
  processed
-RF2611
- processed
-RF2651
- processed
+IPI_nace4
 RF2599
  processed
+IPI_nace4
 RF2612
  processed
-RF2630
+IPI_nace4
+RF2620
  processed
-RF2711
+IPI_nace4
+RF2611
  processed
+IPI_nace4
+RF2640
+ processed
+IPI_nace4
+RF2651
+ processed
+IPI_nace4
 RF2652
  processed
-RF2712
- processed
+IPI_nace4
 RF2670
  processed
-RF2660
+IPI_nace4
+RF2630
  processed
+IPI_nace4
+RF2711
+ processed
+IPI_nace4
+RF2712
+ processed
+IPI_nace4
 RF2720
  processed
+IPI_nace4
 RF2731
  processed
-RF2733
- processed
+IPI_nace4
 RF2732
  processed
+IPI_nace4
 RF2740
  processed
-RF2752
+IPI_nace4
+RF2733
  processed
-RF2812
- processed
+IPI_nace4
 RF2790
  processed
+IPI_nace4
+RF2752
+ processed
+IPI_nace4
+RF2812
+ processed
+IPI_nace4
+RF2660
+ processed
+IPI_nace4
 RF2814
  processed
-RF2815
- processed
+IPI_nace4
 RF2813
  processed
+IPI_nace4
+RF2815
+ processed
+IPI_nace4
 RF2821
  processed
+IPI_nace4
 RF2822
  processed
-RF2823
- processed
-RF2811
- processed
-RF2829
- processed
-RF2830
- processed
+IPI_nace4
 RF2825
  processed
-RF2892
+IPI_nace4
+RF2823
  processed
+IPI_nace4
+RF2829
+ processed
+IPI_nace4
+RF2830
+ processed
+IPI_nace4
+RF2811
+ processed
+IPI_nace4
 RF2841
  processed
-RF2894
- processed
-RF2895
- processed
-RF2893
- processed
+IPI_nace4
 RF2891
  processed
-RF2910
+IPI_nace4
+RF2892
  processed
+IPI_nace4
+RF2895
+ processed
+IPI_nace4
 RF2896
  processed
-RF2751
+IPI_nace4
+RF2893
  processed
-RF2931
- processed
-RF3011
- processed
-RF3012
- processed
+IPI_nace4
 RF2899
  processed
-RF3091
+IPI_nace4
+RF2894
  processed
-RF3030
+IPI_nace4
+RF2910
  processed
+IPI_nace4
+RF2931
+ processed
+IPI_nace4
+RF3011
+ processed
+IPI_nace4
 RF2920
  processed
+IPI_nace4
 RF2932
  processed
+IPI_nace4
 RF3020
  processed
-RF3101
+IPI_nace4
+RF3030
  processed
+IPI_nace4
+RF3091
+ processed
+IPI_nace4
+RF3012
+ processed
+IPI_nace4
 RF3092
  processed
+IPI_nace4
+RF3101
+ processed
+IPI_nace4
 RF3103
  processed
-RF3250
- processed
-RF3212
- processed
+IPI_nace4
 RF3109
  processed
-RF3312
+IPI_nace4
+RF3250
  processed
+IPI_nace4
 RF3299
  processed
+IPI_nace4
 RF3311
  processed
-RF3314
+IPI_nace4
+RF3312
  processed
-RF3315
- processed
-RF3511
- processed
-RF3320
- processed
-RF3316
- processed
+IPI_nace4
 RF3313
  processed
-RF3512
+IPI_nace4
+RF3314
  processed
-RF3522
+IPI_nace4
+RF3315
  processed
-RF3514
+IPI_nace4
+RF3316
  processed
-RF3523
+IPI_nace4
+RF3320
  processed
-RF3513
- processed
-RF3600
- processed
-E4200Y1
- processed
-E4300Y1
- processed
-E4100Y1
- processed
+IPI_nace4
 RF3102
  processed
+IPI_nace4
+RF3511
+ processed
+IPI_nace4
+RF3212
+ processed
+IPI_nace4
+RF3512
+ processed
+IPI_nace4
+RF3522
+ processed
+IPI_nace4
+RF3513
+ processed
+IPI_nace4
+RF3514
+ processed
+IPI_nace4
+RF3523
+ processed
+IPI_nace4
+RF3600
+ processed
+IPI_nace4
+E4200Y1
+ processed
+IPI_nace4
+RF2751
+ processed
+IPI_nace4
+E4100Y1
+ processed
+IPI_nace4
+E4300Y1
+ processed
+IPI_nace4
+RF3230
+ processed
+IPI_nace4
+RF1071
+ processed
+IPI_nace4
 RF1729
  processed
-RF3230
+IPI_nace4
+RF1396
+ processed
+IPI_nace4
+RF1393
  processed
 Flushing bundle...
 Generate Output
 Csv matrix
 generated
 csv
-failed: Cannot invoke "jdplus.toolkit.base.api.timeseries.TsData.isEmpty()" because "ts" is null
+generated
 Csv Arrays
 generated
 Saving new processing...

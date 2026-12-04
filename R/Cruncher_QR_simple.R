@@ -79,10 +79,10 @@ getOption("default_tsmatrix_series")
 getwd()
 cruncher_and_param(
     # Path to workspace 
-    workspace = "workspaces/day2_cruncher.xml",
+    workspace = "workspaces/day3_cruncher.xml",
     rename_multi_documents = TRUE,
     delete_existing_file = TRUE,
-    policy = "complete",
+    policy = "lastoutliers",
     csv_layout = "vtable",
     short_column_headers = FALSE,
     log_file = "workspaces/ws_2.log"
@@ -91,13 +91,15 @@ cruncher_and_param(
 
 
 
-## Generation BQ ---------------------------------------------------------------
+## Generation QR ---------------------------------------------------------------
 
 demetra_path <- "workspaces/day2_cruncher/Output/X13/demetra_m.csv"
 
 QR_X13 <- extract_QR(demetra_path)
 
 QR_X13
+
+str(QR_X13)
 
 # using tramo seats 
 
